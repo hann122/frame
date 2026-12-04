@@ -1,0 +1,119 @@
+{
+ "sop": "VR_extraction_SOP_v9.md",
+ "script": "vr_geometry.py",
+ "frames": 330,
+ "resolution": "1408x792",
+ "calibration": {
+  "table_band_y": [
+   246,
+   743
+  ],
+  "band_px": 497,
+  "scroll_crop_x": [
+   256,
+   1074
+  ],
+  "name_column_x": [
+   265,
+   468
+  ],
+  "pitch_px": 86.496,
+  "pitch_method": "median of 4681 multi-interval row-centre gaps, SE 0.012",
+  "c_1": 47.8,
+  "c_N_settled": 440.2
+ },
+ "scroll": {
+  "dy_range": [
+   -350,
+   350
+  ],
+  "minovl": 134,
+  "span_mae_only": 16822.0,
+  "span_after_row_template": 16822.0,
+  "max_dy": 285,
+  "min_dy": -108,
+  "max_mae": 5.407,
+  "support_lt_2_seams": 0,
+  "seams_at_dy_limit": [],
+  "low_margin_pairs": [],
+  "corrections": []
+ },
+ "overscroll": {
+  "peak_scroll": 16930.0,
+  "peak_frame": "frames/f_0325.jpg",
+  "settled_scroll": 16822.0,
+  "settled_from_frame": "frames/f_0326.jpg",
+  "overscroll_frames": [
+   "frames/f_0324.jpg",
+   "frames/f_0325.jpg"
+  ]
+ },
+ "popup": {
+  "metric": "mean(R-B) over y 246..376, x 256..1074",
+  "baseline": -8.76,
+  "threshold_abs_deviation": 1.0,
+  "suspect_frames": [
+   "frames/f_0181.jpg",
+   "frames/f_0182.jpg",
+   "frames/f_0183.jpg",
+   "frames/f_0184.jpg",
+   "frames/f_0185.jpg",
+   "frames/f_0186.jpg"
+  ]
+ },
+ "dedupe": {
+  "viewports": 211,
+  "longest_dup_cluster": 8,
+  "threshold": 4.0
+ },
+ "panels": {
+  "count": 55,
+  "maxstep": 410.5,
+  "step_min": 57.0,
+  "step_max": 555.0,
+  "gaps_over_maxstep": [
+   [
+    "frames/f_0178.jpg",
+    "frames/f_0187.jpg",
+    555.0
+   ]
+  ]
+ },
+ "stitches": {
+  "count": 14,
+  "panels_per_stitch": 4,
+  "gap_px": 6
+ },
+ "expected_members": {
+  "from_ha_ui": 200,
+  "grid_phase_test": {
+   "198": {
+    "expected_span": 16647.4,
+    "delta_px": 174.6,
+    "delta_rows": 2.018
+   },
+   "199": {
+    "expected_span": 16733.9,
+    "delta_px": 88.1,
+    "delta_rows": 1.018
+   },
+   "200": {
+    "expected_span": 16820.4,
+    "delta_px": 1.6,
+    "delta_rows": 0.018
+   },
+   "201": {
+    "expected_span": 16906.9,
+    "delta_px": -84.9,
+    "delta_rows": -0.982
+   },
+   "202": {
+    "expected_span": 16993.4,
+    "delta_px": -171.4,
+    "delta_rows": -1.982
+   }
+  },
+  "bottom_of_list_test": 200.23,
+  "note": "Reference only. The ONLY expected count is the one Ha reads on the game UI."
+ }
+}
