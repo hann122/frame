@@ -1,0 +1,1629 @@
+{
+ "date": "2026-12-04",
+ "server": "R350",
+ "count": 200,
+ "rows": [
+  {
+   "rank": 1,
+   "name": "Чугуш",
+   "power": 789585204,
+   "kill_points": 56911117074,
+   "activity_points": 8051943
+  },
+  {
+   "rank": 2,
+   "name": "Единств",
+   "power": 603819792,
+   "kill_points": 101244393507,
+   "activity_points": 118280378
+  },
+  {
+   "rank": 3,
+   "name": "133tz",
+   "power": 537830353,
+   "kill_points": 13439957903,
+   "activity_points": 5860000
+  },
+  {
+   "rank": 4,
+   "name": "Timmeee",
+   "power": 386441998,
+   "kill_points": 47192067726,
+   "activity_points": 8364100
+  },
+  {
+   "rank": 5,
+   "name": "ASTERION",
+   "power": 320447629,
+   "kill_points": 33501302135,
+   "activity_points": 7956300
+  },
+  {
+   "rank": 6,
+   "name": "FinistBrFalcon",
+   "power": 301403226,
+   "kill_points": 51257660743,
+   "activity_points": 7548156
+  },
+  {
+   "rank": 7,
+   "name": "Shebeastinem",
+   "power": 266984572,
+   "kill_points": 55683918893,
+   "activity_points": 16300
+  },
+  {
+   "rank": 8,
+   "name": "MONSTER DONG",
+   "power": 262605210,
+   "kill_points": 53962593316,
+   "activity_points": 6681055
+  },
+  {
+   "rank": 9,
+   "name": "MILFnCookies",
+   "power": 242443645,
+   "kill_points": 8420839131,
+   "activity_points": 6101841
+  },
+  {
+   "rank": 10,
+   "name": "skywraith",
+   "power": 240905957,
+   "kill_points": 10462893463,
+   "activity_points": 5667466
+  },
+  {
+   "rank": 11,
+   "name": "Lastangel001",
+   "power": 240808911,
+   "kill_points": 30469397854,
+   "activity_points": 2895730
+  },
+  {
+   "rank": 12,
+   "name": "CRx StalinIV",
+   "power": 235617093,
+   "kill_points": 14712859740,
+   "activity_points": 7736898
+  },
+  {
+   "rank": 13,
+   "name": "Frozen",
+   "power": 234685590,
+   "kill_points": 2886193075,
+   "activity_points": 16337018
+  },
+  {
+   "rank": 14,
+   "name": "Nordic Oak",
+   "power": 233333917,
+   "kill_points": 17549878542,
+   "activity_points": 6903600
+  },
+  {
+   "rank": 15,
+   "name": "Kumiho",
+   "power": 230497646,
+   "kill_points": 8423179023,
+   "activity_points": 7956472
+  },
+  {
+   "rank": 16,
+   "name": "TikiCat",
+   "power": 226339173,
+   "kill_points": 14410281609,
+   "activity_points": 8198962
+  },
+  {
+   "rank": 17,
+   "name": "Jiren",
+   "power": 225918853,
+   "kill_points": 5581433546,
+   "activity_points": 43828442
+  },
+  {
+   "rank": 18,
+   "name": "IMPACT",
+   "power": 225166912,
+   "kill_points": 12003958836,
+   "activity_points": 32110577
+  },
+  {
+   "rank": 19,
+   "name": "Tieu Tam Sinh",
+   "power": 224708949,
+   "kill_points": 8438060730,
+   "activity_points": 5802899
+  },
+  {
+   "rank": 20,
+   "name": "Falcon",
+   "power": 222942719,
+   "kill_points": 5209775143,
+   "activity_points": 8216513
+  },
+  {
+   "rank": 21,
+   "name": "Viktorvad",
+   "power": 219801915,
+   "kill_points": 9581598895,
+   "activity_points": 5832500
+  },
+  {
+   "rank": 22,
+   "name": "Mossad 007",
+   "power": 218534625,
+   "kill_points": 3903110568,
+   "activity_points": 91361592
+  },
+  {
+   "rank": 23,
+   "name": "Colt Canon",
+   "power": 216575872,
+   "kill_points": 18102733764,
+   "activity_points": 8410131
+  },
+  {
+   "rank": 24,
+   "name": "Cookies",
+   "power": 215834803,
+   "kill_points": 26675785064,
+   "activity_points": 154600
+  },
+  {
+   "rank": 25,
+   "name": "DEATH INC",
+   "power": 215205920,
+   "kill_points": 18757090104,
+   "activity_points": 7886848
+  },
+  {
+   "rank": 26,
+   "name": "ZVYAG",
+   "power": 214591323,
+   "kill_points": 24240579624,
+   "activity_points": 7700800
+  },
+  {
+   "rank": 27,
+   "name": "KenAROK",
+   "power": 210847387,
+   "kill_points": 8032203714,
+   "activity_points": 8613442
+  },
+  {
+   "rank": 28,
+   "name": "DEATH isThe WAY",
+   "power": 210838015,
+   "kill_points": 1172188706,
+   "activity_points": 14030500
+  },
+  {
+   "rank": 29,
+   "name": "WithLove",
+   "power": 210666666,
+   "kill_points": 16962265160,
+   "activity_points": 1000
+  },
+  {
+   "rank": 30,
+   "name": "Be3yhunk",
+   "power": 210636053,
+   "kill_points": 5891283111,
+   "activity_points": 8381365
+  },
+  {
+   "rank": 31,
+   "name": "SLOW DEATH",
+   "power": 210057197,
+   "kill_points": 4438502916,
+   "activity_points": 27233742
+  },
+  {
+   "rank": 32,
+   "name": "Mardröm Draugr",
+   "power": 209760340,
+   "kill_points": 6220846437,
+   "activity_points": 6274601
+  },
+  {
+   "rank": 33,
+   "name": "MarceLo",
+   "power": 209271350,
+   "kill_points": 3801259261,
+   "activity_points": 9522663
+  },
+  {
+   "rank": 34,
+   "name": "Rusooo",
+   "power": 209187749,
+   "kill_points": 11486103777,
+   "activity_points": 8081721
+  },
+  {
+   "rank": 35,
+   "name": "GRIGORYAN",
+   "power": 208133710,
+   "kill_points": 18851877762,
+   "activity_points": 7847200
+  },
+  {
+   "rank": 36,
+   "name": "KOLOBOKK",
+   "power": 207746108,
+   "kill_points": 2485528089,
+   "activity_points": 18653739
+  },
+  {
+   "rank": 37,
+   "name": "TRiSTAN",
+   "power": 207724275,
+   "kill_points": 3511870453,
+   "activity_points": 6877327
+  },
+  {
+   "rank": 38,
+   "name": "HellHool",
+   "power": 207493166,
+   "kill_points": 11131393197,
+   "activity_points": 30800
+  },
+  {
+   "rank": 39,
+   "name": "Thaunt",
+   "power": 207086595,
+   "kill_points": 6417799355,
+   "activity_points": 7501300
+  },
+  {
+   "rank": 40,
+   "name": "Urethral Queef",
+   "power": 204798115,
+   "kill_points": 14565053941,
+   "activity_points": 5693400
+  },
+  {
+   "rank": 41,
+   "name": "Phá Quân",
+   "power": 203905652,
+   "kill_points": 2828344029,
+   "activity_points": 23261389
+  },
+  {
+   "rank": 42,
+   "name": "SozYazarTpYapar",
+   "power": 201306858,
+   "kill_points": 14982249601,
+   "activity_points": 5605500
+  },
+  {
+   "rank": 43,
+   "name": "Dron B Kedax",
+   "power": 200990095,
+   "kill_points": 6993838498,
+   "activity_points": 1899600
+  },
+  {
+   "rank": 44,
+   "name": "WølFツ",
+   "power": 200435725,
+   "kill_points": 25121664527,
+   "activity_points": 7373300
+  },
+  {
+   "rank": 45,
+   "name": "Viettell",
+   "power": 200381094,
+   "kill_points": 3509157457,
+   "activity_points": 7599227
+  },
+  {
+   "rank": 46,
+   "name": "Nephrite",
+   "power": 200002813,
+   "kill_points": 11574090603,
+   "activity_points": 5614200
+  },
+  {
+   "rank": 47,
+   "name": "K25",
+   "power": 197734881,
+   "kill_points": 2468943305,
+   "activity_points": 8180500
+  },
+  {
+   "rank": 48,
+   "name": "CoolFarm",
+   "power": 197581337,
+   "kill_points": 7274454622,
+   "activity_points": 6720990
+  },
+  {
+   "rank": 49,
+   "name": "Lord of Dragon",
+   "power": 196385059,
+   "kill_points": 5793824895,
+   "activity_points": 7607600
+  },
+  {
+   "rank": 50,
+   "name": "BeastofLebanon",
+   "power": 195604820,
+   "kill_points": 4427040283,
+   "activity_points": 6450700
+  },
+  {
+   "rank": 51,
+   "name": "ОлежикА5",
+   "power": 195041586,
+   "kill_points": 4959655599,
+   "activity_points": 8296354
+  },
+  {
+   "rank": 52,
+   "name": "MRS DEATH",
+   "power": 193133018,
+   "kill_points": 3833202443,
+   "activity_points": 7500600
+  },
+  {
+   "rank": 53,
+   "name": "Морфей",
+   "power": 192915696,
+   "kill_points": 2541381790,
+   "activity_points": 23817503
+  },
+  {
+   "rank": 54,
+   "name": "Catler",
+   "power": 190007536,
+   "kill_points": 3138027307,
+   "activity_points": 8222914
+  },
+  {
+   "rank": 55,
+   "name": "Axe HongTrang",
+   "power": 188878532,
+   "kill_points": 4171460984,
+   "activity_points": 9594800
+  },
+  {
+   "rank": 56,
+   "name": "Mifeng",
+   "power": 188774993,
+   "kill_points": 4107541106,
+   "activity_points": 5932800
+  },
+  {
+   "rank": 57,
+   "name": "FORSALE",
+   "power": 188059250,
+   "kill_points": 13913232807,
+   "activity_points": 21604358
+  },
+  {
+   "rank": 58,
+   "name": "Tora",
+   "power": 187839198,
+   "kill_points": 2549649880,
+   "activity_points": 6708700
+  },
+  {
+   "rank": 59,
+   "name": "Phong Anh Kiet",
+   "power": 187146562,
+   "kill_points": 2903488629,
+   "activity_points": 7970261
+  },
+  {
+   "rank": 60,
+   "name": "Toroto",
+   "power": 187048927,
+   "kill_points": 4753555213,
+   "activity_points": 6164398
+  },
+  {
+   "rank": 61,
+   "name": "Grimmy",
+   "power": 186244457,
+   "kill_points": 7556537135,
+   "activity_points": 8492784
+  },
+  {
+   "rank": 62,
+   "name": "A R",
+   "power": 184434865,
+   "kill_points": 4187836119,
+   "activity_points": 6599349
+  },
+  {
+   "rank": 63,
+   "name": "Turbonik",
+   "power": 181944159,
+   "kill_points": 4059608751,
+   "activity_points": 6666269
+  },
+  {
+   "rank": 64,
+   "name": "SosiPisoS",
+   "power": 181664862,
+   "kill_points": 6887842338,
+   "activity_points": 7067000
+  },
+  {
+   "rank": 65,
+   "name": "EternalDeath",
+   "power": 181645961,
+   "kill_points": 6249699906,
+   "activity_points": 7372000
+  },
+  {
+   "rank": 66,
+   "name": "Belka",
+   "power": 180325522,
+   "kill_points": 14521710643,
+   "activity_points": 5952464
+  },
+  {
+   "rank": 67,
+   "name": "v Roki v",
+   "power": 180293626,
+   "kill_points": 5142604955,
+   "activity_points": 8002601
+  },
+  {
+   "rank": 68,
+   "name": "TOM DU",
+   "power": 179292540,
+   "kill_points": 6608472950,
+   "activity_points": 32906604
+  },
+  {
+   "rank": 69,
+   "name": "GoJoeGo",
+   "power": 177742716,
+   "kill_points": 12165791472,
+   "activity_points": 6461300
+  },
+  {
+   "rank": 70,
+   "name": "SWS70",
+   "power": 177510188,
+   "kill_points": 4711360729,
+   "activity_points": 17039132
+  },
+  {
+   "rank": 71,
+   "name": "DoraB",
+   "power": 177418950,
+   "kill_points": 4605189293,
+   "activity_points": 5338400
+  },
+  {
+   "rank": 72,
+   "name": "彡MiaMoR彡",
+   "power": 177163931,
+   "kill_points": 1346665143,
+   "activity_points": 7847251
+  },
+  {
+   "rank": 73,
+   "name": "Элвис33",
+   "power": 176708970,
+   "kill_points": 5046136203,
+   "activity_points": 8529551
+  },
+  {
+   "rank": 74,
+   "name": "Fride",
+   "power": 175981055,
+   "kill_points": 4087735737,
+   "activity_points": 8299288
+  },
+  {
+   "rank": 75,
+   "name": "ТОНИГАН",
+   "power": 175890602,
+   "kill_points": 1685132258,
+   "activity_points": 8315531
+  },
+  {
+   "rank": 76,
+   "name": "T1 Tarek",
+   "power": 175278034,
+   "kill_points": 3082693770,
+   "activity_points": 6072100
+  },
+  {
+   "rank": 77,
+   "name": "EzeKiel",
+   "power": 175056045,
+   "kill_points": 5664075692,
+   "activity_points": 6703247
+  },
+  {
+   "rank": 78,
+   "name": "Leoo",
+   "power": 174474072,
+   "kill_points": 3566695842,
+   "activity_points": 14343437
+  },
+  {
+   "rank": 79,
+   "name": "DickeY",
+   "power": 174088366,
+   "kill_points": 6151695038,
+   "activity_points": 8203898
+  },
+  {
+   "rank": 80,
+   "name": "l3omb",
+   "power": 173912109,
+   "kill_points": 1560780726,
+   "activity_points": 7666099
+  },
+  {
+   "rank": 81,
+   "name": "KillaT",
+   "power": 173900760,
+   "kill_points": 8742980206,
+   "activity_points": 8037726
+  },
+  {
+   "rank": 82,
+   "name": "FallenAngel",
+   "power": 173550318,
+   "kill_points": 4649373072,
+   "activity_points": 6478330
+  },
+  {
+   "rank": 83,
+   "name": "Inspector Crow",
+   "power": 172509524,
+   "kill_points": 3959353923,
+   "activity_points": 261300
+  },
+  {
+   "rank": 84,
+   "name": "Công Đạo",
+   "power": 172214547,
+   "kill_points": 4004376654,
+   "activity_points": 7432609
+  },
+  {
+   "rank": 85,
+   "name": "Phúc XO",
+   "power": 171885672,
+   "kill_points": 3455674265,
+   "activity_points": 7261398
+  },
+  {
+   "rank": 86,
+   "name": "peacefall",
+   "power": 171567063,
+   "kill_points": 4411034115,
+   "activity_points": 8936913
+  },
+  {
+   "rank": 87,
+   "name": "Mumford",
+   "power": 171453350,
+   "kill_points": 595302384,
+   "activity_points": 11818612
+  },
+  {
+   "rank": 88,
+   "name": "brayan",
+   "power": 171089340,
+   "kill_points": 1641853160,
+   "activity_points": 117370739
+  },
+  {
+   "rank": 89,
+   "name": "Mintael",
+   "power": 170981861,
+   "kill_points": 1147122837,
+   "activity_points": 8393400
+  },
+  {
+   "rank": 90,
+   "name": "KaRaSu",
+   "power": 170729343,
+   "kill_points": 1989693775,
+   "activity_points": 7574700
+  },
+  {
+   "rank": 91,
+   "name": "Simēply",
+   "power": 170550635,
+   "kill_points": 5731292873,
+   "activity_points": 3381600
+  },
+  {
+   "rank": 92,
+   "name": "Reggard",
+   "power": 170523190,
+   "kill_points": 7044538919,
+   "activity_points": 10680300
+  },
+  {
+   "rank": 93,
+   "name": "D R A G 0 N",
+   "power": 170444362,
+   "kill_points": 3377996234,
+   "activity_points": 7293509
+  },
+  {
+   "rank": 94,
+   "name": "S i r",
+   "power": 170390906,
+   "kill_points": 1519260984,
+   "activity_points": 6382900
+  },
+  {
+   "rank": 95,
+   "name": "o0oHackDiep68",
+   "power": 169950222,
+   "kill_points": 1475414874,
+   "activity_points": 5589463
+  },
+  {
+   "rank": 96,
+   "name": "Vietgangz",
+   "power": 169537874,
+   "kill_points": 3051474639,
+   "activity_points": 7563400
+  },
+  {
+   "rank": 97,
+   "name": "Quantum",
+   "power": 169283250,
+   "kill_points": 1822168022,
+   "activity_points": 7788820
+  },
+  {
+   "rank": 98,
+   "name": "Axe Ex Mashina",
+   "power": 169179112,
+   "kill_points": 11318053336,
+   "activity_points": 5689012
+  },
+  {
+   "rank": 99,
+   "name": "BRAVE",
+   "power": 168906098,
+   "kill_points": 7706519488,
+   "activity_points": 7075800
+  },
+  {
+   "rank": 100,
+   "name": "Kenvin Tai",
+   "power": 168589118,
+   "kill_points": 1261959344,
+   "activity_points": 7431400
+  },
+  {
+   "rank": 101,
+   "name": "ioRi yaGami",
+   "power": 168235590,
+   "kill_points": 8105289166,
+   "activity_points": 6340339
+  },
+  {
+   "rank": 102,
+   "name": "Beckett fett",
+   "power": 166261954,
+   "kill_points": 4317045746,
+   "activity_points": 6677897
+  },
+  {
+   "rank": 103,
+   "name": "hab1st",
+   "power": 166084197,
+   "kill_points": 2810989822,
+   "activity_points": 6303500
+  },
+  {
+   "rank": 104,
+   "name": "Okeanisa",
+   "power": 165472331,
+   "kill_points": 1195175238,
+   "activity_points": 8266163
+  },
+  {
+   "rank": 105,
+   "name": "Barcode",
+   "power": 165271023,
+   "kill_points": 3201798869,
+   "activity_points": 42666229
+  },
+  {
+   "rank": 106,
+   "name": "Noixa",
+   "power": 164992038,
+   "kill_points": 4000781943,
+   "activity_points": 16006643
+  },
+  {
+   "rank": 107,
+   "name": "Griffin",
+   "power": 164873195,
+   "kill_points": 3585892657,
+   "activity_points": 819800
+  },
+  {
+   "rank": 108,
+   "name": "Peace",
+   "power": 164022827,
+   "kill_points": 5245077628,
+   "activity_points": 8310377
+  },
+  {
+   "rank": 109,
+   "name": "BORYA ROCKSTAR",
+   "power": 163725972,
+   "kill_points": 6247165742,
+   "activity_points": 7784200
+  },
+  {
+   "rank": 110,
+   "name": "Simona",
+   "power": 163454801,
+   "kill_points": 8013669736,
+   "activity_points": 6372100
+  },
+  {
+   "rank": 111,
+   "name": "FalconN",
+   "power": 163315620,
+   "kill_points": 3095875214,
+   "activity_points": 309300
+  },
+  {
+   "rank": 112,
+   "name": "Viddar160",
+   "power": 163107245,
+   "kill_points": 779410518,
+   "activity_points": 8247610
+  },
+  {
+   "rank": 113,
+   "name": "Bối Bối",
+   "power": 162226976,
+   "kill_points": 1171159682,
+   "activity_points": 7334600
+  },
+  {
+   "rank": 114,
+   "name": "KatälønEc",
+   "power": 162108161,
+   "kill_points": 12562916923,
+   "activity_points": 5239300
+  },
+  {
+   "rank": 115,
+   "name": "FLAMES",
+   "power": 162085718,
+   "kill_points": 3014512282,
+   "activity_points": 6605740
+  },
+  {
+   "rank": 116,
+   "name": "ДаНуНа",
+   "power": 161701443,
+   "kill_points": 2418891950,
+   "activity_points": 8315728
+  },
+  {
+   "rank": 117,
+   "name": "nirr",
+   "power": 161567409,
+   "kill_points": 4495162937,
+   "activity_points": 7897676
+  },
+  {
+   "rank": 118,
+   "name": "AHT",
+   "power": 161183091,
+   "kill_points": 2901122785,
+   "activity_points": 8430108
+  },
+  {
+   "rank": 119,
+   "name": "VALN",
+   "power": 160610116,
+   "kill_points": 1935806503,
+   "activity_points": 17042704
+  },
+  {
+   "rank": 120,
+   "name": "Barb",
+   "power": 160034192,
+   "kill_points": 19519127081,
+   "activity_points": 1460600
+  },
+  {
+   "rank": 121,
+   "name": "XxBlodreinaxX",
+   "power": 160014756,
+   "kill_points": 1550470372,
+   "activity_points": 7329371
+  },
+  {
+   "rank": 122,
+   "name": "MR BIn",
+   "power": 159587341,
+   "kill_points": 1400237801,
+   "activity_points": 7040020
+  },
+  {
+   "rank": 123,
+   "name": "RemarkNess",
+   "power": 158828400,
+   "kill_points": 1869926235,
+   "activity_points": 7583600
+  },
+  {
+   "rank": 124,
+   "name": "Nuca",
+   "power": 155866667,
+   "kill_points": 2456029895,
+   "activity_points": 9608109
+  },
+  {
+   "rank": 125,
+   "name": "Bonk",
+   "power": 155510264,
+   "kill_points": 4361010651,
+   "activity_points": 7627243
+  },
+  {
+   "rank": 126,
+   "name": "54oLeNkA54",
+   "power": 154660533,
+   "kill_points": 1252856729,
+   "activity_points": 7593390
+  },
+  {
+   "rank": 127,
+   "name": "UNITY",
+   "power": 154187462,
+   "kill_points": 3533086899,
+   "activity_points": 1411619
+  },
+  {
+   "rank": 128,
+   "name": "RAIJIN",
+   "power": 153794774,
+   "kill_points": 10963710958,
+   "activity_points": 6536414
+  },
+  {
+   "rank": 129,
+   "name": "QuangChau",
+   "power": 153331910,
+   "kill_points": 2102380481,
+   "activity_points": 9658791
+  },
+  {
+   "rank": 130,
+   "name": "nephew",
+   "power": 152024505,
+   "kill_points": 3323438366,
+   "activity_points": 4574100
+  },
+  {
+   "rank": 131,
+   "name": "KRONUS",
+   "power": 151649261,
+   "kill_points": 1615974654,
+   "activity_points": 7912919
+  },
+  {
+   "rank": 132,
+   "name": "RenatDoc",
+   "power": 151554686,
+   "kill_points": 6695502544,
+   "activity_points": 6108999
+  },
+  {
+   "rank": 133,
+   "name": "zapekanka",
+   "power": 151411062,
+   "kill_points": 3566527619,
+   "activity_points": 7852197
+  },
+  {
+   "rank": 134,
+   "name": "ТиарА",
+   "power": 150906354,
+   "kill_points": 942486421,
+   "activity_points": 7077948
+  },
+  {
+   "rank": 135,
+   "name": "RusVikingGirl",
+   "power": 150702275,
+   "kill_points": 3039469722,
+   "activity_points": 9936153
+  },
+  {
+   "rank": 136,
+   "name": "MR HuyCuong90",
+   "power": 150393083,
+   "kill_points": 2316248252,
+   "activity_points": 10007638
+  },
+  {
+   "rank": 137,
+   "name": "Naineti",
+   "power": 150232810,
+   "kill_points": 1268515448,
+   "activity_points": 6843865
+  },
+  {
+   "rank": 138,
+   "name": "Herooo",
+   "power": 149936519,
+   "kill_points": 1651408594,
+   "activity_points": 8056347
+  },
+  {
+   "rank": 139,
+   "name": "Surgeon OfDeath",
+   "power": 149605721,
+   "kill_points": 3584602395,
+   "activity_points": 36144218
+  },
+  {
+   "rank": 140,
+   "name": "AMAK",
+   "power": 149471219,
+   "kill_points": 5572288562,
+   "activity_points": 2862900
+  },
+  {
+   "rank": 141,
+   "name": "Lucid Dream",
+   "power": 149382128,
+   "kill_points": 3323723968,
+   "activity_points": 5022129
+  },
+  {
+   "rank": 142,
+   "name": "Quang Vi",
+   "power": 149319131,
+   "kill_points": 2244910394,
+   "activity_points": 7143517
+  },
+  {
+   "rank": 143,
+   "name": "Tinuviel",
+   "power": 148584462,
+   "kill_points": 1561091085,
+   "activity_points": 112355459
+  },
+  {
+   "rank": 144,
+   "name": "Starry Nights",
+   "power": 148371543,
+   "kill_points": 3019941458,
+   "activity_points": 25447209
+  },
+  {
+   "rank": 145,
+   "name": "Enem",
+   "power": 147170842,
+   "kill_points": 4963108967,
+   "activity_points": 17518997
+  },
+  {
+   "rank": 146,
+   "name": "FAKEINSHIT",
+   "power": 146697069,
+   "kill_points": 2243264268,
+   "activity_points": 7373007
+  },
+  {
+   "rank": 147,
+   "name": "XxLilithxX",
+   "power": 146284532,
+   "kill_points": 2230525018,
+   "activity_points": 5394194
+  },
+  {
+   "rank": 148,
+   "name": "ТагилРу",
+   "power": 145840790,
+   "kill_points": 1460184741,
+   "activity_points": 8142576
+  },
+  {
+   "rank": 149,
+   "name": "Mjølner",
+   "power": 145654634,
+   "kill_points": 1285154429,
+   "activity_points": 44642796
+  },
+  {
+   "rank": 150,
+   "name": "FishツKa",
+   "power": 144805227,
+   "kill_points": 768974895,
+   "activity_points": 44587216
+  },
+  {
+   "rank": 151,
+   "name": "MeLioDas",
+   "power": 144598471,
+   "kill_points": 1490399463,
+   "activity_points": 6186676
+  },
+  {
+   "rank": 152,
+   "name": "zklmn",
+   "power": 144210706,
+   "kill_points": 1957084421,
+   "activity_points": 7024357
+  },
+  {
+   "rank": 153,
+   "name": "Witch",
+   "power": 143844212,
+   "kill_points": 3588038377,
+   "activity_points": 6603395
+  },
+  {
+   "rank": 154,
+   "name": "KanaeL",
+   "power": 142340258,
+   "kill_points": 974302557,
+   "activity_points": 7719143
+  },
+  {
+   "rank": 155,
+   "name": "UHTRED BR",
+   "power": 142088201,
+   "kill_points": 3868591946,
+   "activity_points": 8211309
+  },
+  {
+   "rank": 156,
+   "name": "Nastenblsh",
+   "power": 142054633,
+   "kill_points": 6333244500,
+   "activity_points": 54569736
+  },
+  {
+   "rank": 157,
+   "name": "Анютка",
+   "power": 141891823,
+   "kill_points": 1532866041,
+   "activity_points": 7227700
+  },
+  {
+   "rank": 158,
+   "name": "Rebel Valkyrie",
+   "power": 141795760,
+   "kill_points": 3297019815,
+   "activity_points": 7181135
+  },
+  {
+   "rank": 159,
+   "name": "Katrin195",
+   "power": 141319412,
+   "kill_points": 555359372,
+   "activity_points": 9342841
+  },
+  {
+   "rank": 160,
+   "name": "xxx LEGACY xxx",
+   "power": 141213537,
+   "kill_points": 1468579367,
+   "activity_points": 10000201
+  },
+  {
+   "rank": 161,
+   "name": "Peegee",
+   "power": 140872616,
+   "kill_points": 2080367925,
+   "activity_points": 11756866
+  },
+  {
+   "rank": 162,
+   "name": "xxx KABUTO xxx",
+   "power": 140555839,
+   "kill_points": 933328767,
+   "activity_points": 77234088
+  },
+  {
+   "rank": 163,
+   "name": "Cros",
+   "power": 140524234,
+   "kill_points": 1034803492,
+   "activity_points": 66633680
+  },
+  {
+   "rank": 164,
+   "name": "hugoelse",
+   "power": 138687054,
+   "kill_points": 6066217999,
+   "activity_points": 8178455
+  },
+  {
+   "rank": 165,
+   "name": "Cokon 1000",
+   "power": 138640915,
+   "kill_points": 2618088295,
+   "activity_points": 8158985
+  },
+  {
+   "rank": 166,
+   "name": "Dima 1",
+   "power": 137856350,
+   "kill_points": 1919038963,
+   "activity_points": 100967831
+  },
+  {
+   "rank": 167,
+   "name": "x Kraken x",
+   "power": 137666999,
+   "kill_points": 2283855423,
+   "activity_points": 7930262
+  },
+  {
+   "rank": 168,
+   "name": "Macabeyi",
+   "power": 136822164,
+   "kill_points": 5105469186,
+   "activity_points": 7611000
+  },
+  {
+   "rank": 169,
+   "name": "Winchesterr",
+   "power": 136721748,
+   "kill_points": 3543190260,
+   "activity_points": 16861600
+  },
+  {
+   "rank": 170,
+   "name": "So1o",
+   "power": 136125346,
+   "kill_points": 14947878540,
+   "activity_points": 6223517
+  },
+  {
+   "rank": 171,
+   "name": "Vladislav",
+   "power": 135488804,
+   "kill_points": 4210468847,
+   "activity_points": 3434677
+  },
+  {
+   "rank": 172,
+   "name": "MarQ",
+   "power": 135425656,
+   "kill_points": 1602434511,
+   "activity_points": 7352133
+  },
+  {
+   "rank": 173,
+   "name": "Còi",
+   "power": 134155916,
+   "kill_points": 4349223724,
+   "activity_points": 2443100
+  },
+  {
+   "rank": 174,
+   "name": "Cold Blood",
+   "power": 133768594,
+   "kill_points": 1767449295,
+   "activity_points": 15897000
+  },
+  {
+   "rank": 175,
+   "name": "Doc7Ragnar",
+   "power": 133437771,
+   "kill_points": 1119470434,
+   "activity_points": 7666342
+  },
+  {
+   "rank": 176,
+   "name": "Ma 5asaK",
+   "power": 133267336,
+   "kill_points": 1693508783,
+   "activity_points": 6525700
+  },
+  {
+   "rank": 177,
+   "name": "KsuKoX",
+   "power": 133009577,
+   "kill_points": 1337800178,
+   "activity_points": 7163058
+  },
+  {
+   "rank": 178,
+   "name": "Lara4ka",
+   "power": 131231405,
+   "kill_points": 885823076,
+   "activity_points": 9091000
+  },
+  {
+   "rank": 179,
+   "name": "Veto4ka",
+   "power": 131073963,
+   "kill_points": 1252044210,
+   "activity_points": 9687214
+  },
+  {
+   "rank": 180,
+   "name": "Деонисс",
+   "power": 128543085,
+   "kill_points": 960693994,
+   "activity_points": 7152000
+  },
+  {
+   "rank": 181,
+   "name": "викинг 22",
+   "power": 128310639,
+   "kill_points": 3762924093,
+   "activity_points": 9438824
+  },
+  {
+   "rank": 182,
+   "name": "kwitchypoo",
+   "power": 128208967,
+   "kill_points": 1361776570,
+   "activity_points": 7421658
+  },
+  {
+   "rank": 183,
+   "name": "Пуша",
+   "power": 126161003,
+   "kill_points": 3239602107,
+   "activity_points": 6968200
+  },
+  {
+   "rank": 184,
+   "name": "SEXY COOKIE 2",
+   "power": 125545954,
+   "kill_points": 1460986712,
+   "activity_points": 212700
+  },
+  {
+   "rank": 185,
+   "name": "Mqmr",
+   "power": 125542157,
+   "kill_points": 5477064815,
+   "activity_points": 7879188
+  },
+  {
+   "rank": 186,
+   "name": "Zvyagovna",
+   "power": 124704641,
+   "kill_points": 1054722800,
+   "activity_points": 7624800
+  },
+  {
+   "rank": 187,
+   "name": "Severo",
+   "power": 123445106,
+   "kill_points": 1463960179,
+   "activity_points": 7368400
+  },
+  {
+   "rank": 188,
+   "name": "Bec",
+   "power": 122314496,
+   "kill_points": 3518420560,
+   "activity_points": 6923900
+  },
+  {
+   "rank": 189,
+   "name": "Anton152",
+   "power": 120072080,
+   "kill_points": 681071233,
+   "activity_points": 26121111
+  },
+  {
+   "rank": 190,
+   "name": "DaVoRa",
+   "power": 119997169,
+   "kill_points": 1134934891,
+   "activity_points": 34291532
+  },
+  {
+   "rank": 191,
+   "name": "Legion XI",
+   "power": 118207583,
+   "kill_points": 457391301,
+   "activity_points": 1702800
+  },
+  {
+   "rank": 192,
+   "name": "Tyr Olafsson",
+   "power": 115362005,
+   "kill_points": 6475505947,
+   "activity_points": 793400
+  },
+  {
+   "rank": 193,
+   "name": "PrincessSunless",
+   "power": 108105099,
+   "kill_points": 386499261,
+   "activity_points": 7338296
+  },
+  {
+   "rank": 194,
+   "name": "Leader392837282",
+   "power": 107490299,
+   "kill_points": 1519923630,
+   "activity_points": 4256500
+  },
+  {
+   "rank": 195,
+   "name": "kira mean count",
+   "power": 91542908,
+   "kill_points": 516899016,
+   "activity_points": 0
+  },
+  {
+   "rank": 196,
+   "name": "Баночка",
+   "power": 88979379,
+   "kill_points": 110780163,
+   "activity_points": 42640443
+  },
+  {
+   "rank": 197,
+   "name": "SEXY COOKIE",
+   "power": 75328851,
+   "kill_points": 411293351,
+   "activity_points": 2419000
+  },
+  {
+   "rank": 198,
+   "name": "Nasty junior",
+   "power": 59520958,
+   "kill_points": 15237101,
+   "activity_points": 7312013
+  },
+  {
+   "rank": 199,
+   "name": "легион4",
+   "power": 56348472,
+   "kill_points": 95559947,
+   "activity_points": 1636100
+  },
+  {
+   "rank": 200,
+   "name": "Legion X",
+   "power": 44370376,
+   "kill_points": 102627101,
+   "activity_points": 1573100
+  }
+ ],
+ "panel_rows": {
+  "1": [
+   1,
+   6
+  ],
+  "2": [
+   5,
+   10
+  ],
+  "3": [
+   10,
+   14
+  ],
+  "4": [
+   14,
+   19
+  ],
+  "5": [
+   18,
+   23
+  ],
+  "6": [
+   22,
+   26
+  ],
+  "7": [
+   26,
+   30
+  ],
+  "8": [
+   28,
+   33
+  ],
+  "9": [
+   32,
+   36
+  ],
+  "10": [
+   35,
+   39
+  ],
+  "11": [
+   38,
+   43
+  ],
+  "12": [
+   41,
+   46
+  ],
+  "13": [
+   46,
+   50
+  ],
+  "14": [
+   50,
+   54
+  ],
+  "15": [
+   54,
+   59
+  ],
+  "16": [
+   57,
+   61
+  ],
+  "17": [
+   60,
+   65
+  ],
+  "18": [
+   64,
+   69
+  ],
+  "19": [
+   67,
+   71
+  ],
+  "20": [
+   70,
+   75
+  ],
+  "21": [
+   73,
+   78
+  ],
+  "22": [
+   76,
+   81
+  ],
+  "23": [
+   80,
+   84
+  ],
+  "24": [
+   83,
+   87
+  ],
+  "25": [
+   86,
+   91
+  ],
+  "26": [
+   90,
+   95
+  ],
+  "27": [
+   95,
+   99
+  ],
+  "28": [
+   99,
+   104
+  ],
+  "29": [
+   100,
+   105
+  ],
+  "30": [
+   106,
+   111
+  ],
+  "31": [
+   111,
+   115
+  ],
+  "32": [
+   114,
+   119
+  ],
+  "33": [
+   118,
+   123
+  ],
+  "34": [
+   121,
+   126
+  ],
+  "35": [
+   125,
+   130
+  ],
+  "36": [
+   129,
+   134
+  ],
+  "37": [
+   134,
+   138
+  ],
+  "38": [
+   138,
+   142
+  ],
+  "39": [
+   141,
+   145
+  ],
+  "40": [
+   144,
+   149
+  ],
+  "41": [
+   146,
+   151
+  ],
+  "42": [
+   150,
+   155
+  ],
+  "43": [
+   154,
+   159
+  ],
+  "44": [
+   158,
+   163
+  ],
+  "45": [
+   161,
+   166
+  ],
+  "46": [
+   165,
+   170
+  ],
+  "47": [
+   169,
+   174
+  ],
+  "48": [
+   172,
+   177
+  ],
+  "49": [
+   176,
+   181
+  ],
+  "50": [
+   179,
+   184
+  ],
+  "51": [
+   183,
+   187
+  ],
+  "52": [
+   185,
+   190
+  ],
+  "53": [
+   188,
+   193
+  ],
+  "54": [
+   192,
+   197
+  ],
+  "55": [
+   195,
+   200
+  ]
+ }
+}

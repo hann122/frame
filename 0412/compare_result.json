@@ -1,0 +1,5118 @@
+{
+ "meta": {
+  "d1_date": "2026-11-18",
+  "d2_date": "2026-12-04",
+  "elapsed_days": 16,
+  "d1_rows": 199,
+  "d2_rows": 200,
+  "aliases_as_of": "2026-11-18",
+  "rank_win": 50,
+  "kp_ceil": 0.2762991829162252,
+  "kp_ceil_source": "max of 190-pair control group x 1.1",
+  "kp_tight_p90": 0.11424778370581361,
+  "control_group": {
+   "n": 190,
+   "min": 0.0,
+   "median": 0.045064519096730524,
+   "p90": 0.11424778370581361,
+   "max": 0.2511810753783865
+  },
+  "act_collapse_rate": 0.032,
+  "act_reset_signal_usable": true,
+  "ratios": {
+   "pass1_rate": 0.95,
+   "turnover": 0.035,
+   "pool_size": 90
+  },
+  "special_day_mode": false,
+  "migration_flag": false,
+  "bottom_proven": true,
+  "pass_counts": {
+   "1": 190,
+   "2": 6,
+   "3": 0
+  },
+  "balance": {
+   "D2 == matched + D2-only": true,
+   "D1 == matched + D1-only": true,
+   "D2 == D1 - left + new (+excluded)": true
+  },
+  "decisions_file": null
+ },
+ "checks": {
+  "power_strictly_decreasing_in_list_order": true,
+  "duplicate_triples": [],
+  "rows_read": 200,
+  "ui_count": 200,
+  "count_matches_ui": true,
+  "adjacent_pair_coverage": "198/199",
+  "uncovered_pairs": [
+   105
+  ],
+  "ambiguous_or_unread_d2": [],
+  "alias_as_of_equals_d1": true
+ },
+ "pairs": [
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Чугуш\"",
+   "d1": {
+    "id": "R350-0001",
+    "canon": "Chugush",
+    "screen": "Чугуш",
+    "rank": 1,
+    "P": 819765999,
+    "K": 54467104328,
+    "A": 2751588
+   },
+   "d2": {
+    "rank": 1,
+    "list_row": 1,
+    "name": "Чугуш",
+    "P": 789585204,
+    "K": 56911117074,
+    "A": 8051943
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0002",
+    "canon": "Единств",
+    "screen": "Единств",
+    "rank": 2,
+    "P": 661861817,
+    "K": 93680903399,
+    "A": 111699978
+   },
+   "d2": {
+    "rank": 2,
+    "list_row": 2,
+    "name": "Единств",
+    "P": 603819792,
+    "K": 101244393507,
+    "A": 118280378
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0003",
+    "canon": "133tz",
+    "screen": "133tz",
+    "rank": 3,
+    "P": 547027273,
+    "K": 12742068513,
+    "A": 675700
+   },
+   "d2": {
+    "rank": 3,
+    "list_row": 3,
+    "name": "133tz",
+    "P": 537830353,
+    "K": 13439957903,
+    "A": 5860000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0004",
+    "canon": "Timmeee",
+    "screen": "Timmeee",
+    "rank": 4,
+    "P": 378011668,
+    "K": 45175232826,
+    "A": 2797800
+   },
+   "d2": {
+    "rank": 4,
+    "list_row": 4,
+    "name": "Timmeee",
+    "P": 386441998,
+    "K": 47192067726,
+    "A": 8364100
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0005",
+    "canon": "ASTERION",
+    "screen": "ASTERION",
+    "rank": 5,
+    "P": 315558399,
+    "K": 32598315954,
+    "A": 2574100
+   },
+   "d2": {
+    "rank": 5,
+    "list_row": 5,
+    "name": "ASTERION",
+    "P": 320447629,
+    "K": 33501302135,
+    "A": 7956300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0250",
+    "canon": "FinistBrFalcon",
+    "screen": "FinistBrFalcon",
+    "rank": 6,
+    "P": 300701112,
+    "K": 43795151620,
+    "A": 991509
+   },
+   "d2": {
+    "rank": 6,
+    "list_row": 6,
+    "name": "FinistBrFalcon",
+    "P": 301403226,
+    "K": 51257660743,
+    "A": 7548156
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0014",
+    "canon": "Shebeastinem",
+    "screen": "Shebeastinem",
+    "rank": 7,
+    "P": 279539984,
+    "K": 53429331728,
+    "A": 1058600
+   },
+   "d2": {
+    "rank": 7,
+    "list_row": 7,
+    "name": "Shebeastinem",
+    "P": 266984572,
+    "K": 55683918893,
+    "A": 16300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0008",
+    "canon": "CRx StalinIV",
+    "screen": "CRx StalinIV",
+    "rank": 8,
+    "P": 272178898,
+    "K": 14181617396,
+    "A": 2678571
+   },
+   "d2": {
+    "rank": 12,
+    "list_row": 12,
+    "name": "CRx StalinIV",
+    "P": 235617093,
+    "K": 14712859740,
+    "A": 7736898
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0027",
+    "canon": "MONSTER DONG",
+    "screen": "MONSTER DONG",
+    "rank": 12,
+    "P": 233188303,
+    "K": 50006788540,
+    "A": 1211506
+   },
+   "d2": {
+    "rank": 8,
+    "list_row": 8,
+    "name": "MONSTER DONG",
+    "P": 262605210,
+    "K": 53962593316,
+    "A": 6681055
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0007",
+    "canon": "Lastangel001",
+    "screen": "Lastangel001",
+    "rank": 9,
+    "P": 245084603,
+    "K": 28207338326,
+    "A": 2734840
+   },
+   "d2": {
+    "rank": 11,
+    "list_row": 11,
+    "name": "Lastangel001",
+    "P": 240808911,
+    "K": 30469397854,
+    "A": 2895730
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0048",
+    "canon": "MILFnCookies",
+    "screen": "MILFnCookies",
+    "rank": 19,
+    "P": 223973350,
+    "K": 7770166863,
+    "A": 397500
+   },
+   "d2": {
+    "rank": 9,
+    "list_row": 9,
+    "name": "MILFnCookies",
+    "P": 242443645,
+    "K": 8420839131,
+    "A": 6101841
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0006",
+    "canon": "skywraith",
+    "screen": "skywraith",
+    "rank": 10,
+    "P": 240326375,
+    "K": 9918284218,
+    "A": 873491
+   },
+   "d2": {
+    "rank": 10,
+    "list_row": 10,
+    "name": "skywraith",
+    "P": 240905957,
+    "K": 10462893463,
+    "A": 5667466
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0009",
+    "canon": "Nordic Oak",
+    "screen": "Nordic Oak",
+    "rank": 11,
+    "P": 237899096,
+    "K": 17014722978,
+    "A": 1105100
+   },
+   "d2": {
+    "rank": 14,
+    "list_row": 14,
+    "name": "Nordic Oak",
+    "P": 233333917,
+    "K": 17549878542,
+    "A": 6903600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0030",
+    "canon": "Frozen",
+    "screen": "Frozen",
+    "rank": 17,
+    "P": 224457724,
+    "K": 2847860273,
+    "A": 10828469
+   },
+   "d2": {
+    "rank": 13,
+    "list_row": 13,
+    "name": "Frozen",
+    "P": 234685590,
+    "K": 2886193075,
+    "A": 16337018
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0017",
+    "canon": "Colt Canon",
+    "screen": "Colt Canon",
+    "rank": 13,
+    "P": 231406236,
+    "K": 16483072312,
+    "A": 2694154
+   },
+   "d2": {
+    "rank": 23,
+    "list_row": 23,
+    "name": "Colt Canon",
+    "P": 216575872,
+    "K": 18102733764,
+    "A": 8410131
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0026",
+    "canon": "Kumiho",
+    "screen": "Kumiho",
+    "rank": 25,
+    "P": 217230780,
+    "K": 8330492626,
+    "A": 2572287
+   },
+   "d2": {
+    "rank": 15,
+    "list_row": 15,
+    "name": "Kumiho",
+    "P": 230497646,
+    "K": 8423179023,
+    "A": 7956472
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0253",
+    "canon": "HellHool",
+    "screen": "HellHool",
+    "rank": 14,
+    "P": 230118229,
+    "K": 9221793678,
+    "A": 1029100
+   },
+   "d2": {
+    "rank": 38,
+    "list_row": 38,
+    "name": "HellHool",
+    "P": 207493166,
+    "K": 11131393197,
+    "A": 30800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"WølFツ\"",
+   "d1": {
+    "id": "R350-0021",
+    "canon": "DANIEL SHEHU",
+    "screen": "WølFツ",
+    "rank": 15,
+    "P": 227647720,
+    "K": 24940884541,
+    "A": 2351800
+   },
+   "d2": {
+    "rank": 44,
+    "list_row": 44,
+    "name": "WølFツ",
+    "P": 200435725,
+    "K": 25121664527,
+    "A": 7373300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0015",
+    "canon": "TikiCat",
+    "screen": "TikiCat",
+    "rank": 18,
+    "P": 224145975,
+    "K": 11517343007,
+    "A": 2505000
+   },
+   "d2": {
+    "rank": 16,
+    "list_row": 16,
+    "name": "TikiCat",
+    "P": 226339173,
+    "K": 14410281609,
+    "A": 8198962
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0043",
+    "canon": "Jiren",
+    "screen": "Jiren",
+    "rank": 16,
+    "P": 225036674,
+    "K": 5497721232,
+    "A": 38749142
+   },
+   "d2": {
+    "rank": 17,
+    "list_row": 17,
+    "name": "Jiren",
+    "P": 225918853,
+    "K": 5581433546,
+    "A": 43828442
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0010",
+    "canon": "IMPACT",
+    "screen": "IMPACT",
+    "rank": 21,
+    "P": 221832865,
+    "K": 11498203386,
+    "A": 25105277
+   },
+   "d2": {
+    "rank": 18,
+    "list_row": 18,
+    "name": "IMPACT",
+    "P": 225166912,
+    "K": 12003958836,
+    "A": 32110577
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0039",
+    "canon": "Tieu Tam Sinh",
+    "screen": "Tieu Tam Sinh",
+    "rank": 48,
+    "P": 195104864,
+    "K": 8331173385,
+    "A": 49300
+   },
+   "d2": {
+    "rank": 19,
+    "list_row": 19,
+    "name": "Tieu Tam Sinh",
+    "P": 224708949,
+    "K": 8438060730,
+    "A": 5802899
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0023",
+    "canon": "Falcon",
+    "screen": "Falcon",
+    "rank": 20,
+    "P": 222775876,
+    "K": 4649911988,
+    "A": 2947343
+   },
+   "d2": {
+    "rank": 20,
+    "list_row": 20,
+    "name": "Falcon",
+    "P": 222942719,
+    "K": 5209775143,
+    "A": 8216513
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0025",
+    "canon": "Viktorvad",
+    "screen": "Viktorvad",
+    "rank": 22,
+    "P": 221589847,
+    "K": 8771235350,
+    "A": 212700
+   },
+   "d2": {
+    "rank": 21,
+    "list_row": 21,
+    "name": "Viktorvad",
+    "P": 219801915,
+    "K": 9581598895,
+    "A": 5832500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"WithLove\"",
+   "d1": {
+    "id": "R350-0011",
+    "canon": "Anew27",
+    "screen": "WithLove",
+    "rank": 23,
+    "P": 221037106,
+    "K": 15911419728,
+    "A": 5200
+   },
+   "d2": {
+    "rank": 29,
+    "list_row": 29,
+    "name": "WithLove",
+    "P": 210666666,
+    "K": 16962265160,
+    "A": 1000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0031",
+    "canon": "DEATH INC",
+    "screen": "DEATH INC",
+    "rank": 24,
+    "P": 219177866,
+    "K": 18443580758,
+    "A": 2859548
+   },
+   "d2": {
+    "rank": 25,
+    "list_row": 25,
+    "name": "DEATH INC",
+    "P": 215205920,
+    "K": 18757090104,
+    "A": 7886848
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0036",
+    "canon": "Mossad 007",
+    "screen": "Mossad 007",
+    "rank": 30,
+    "P": 209932723,
+    "K": 3749869448,
+    "A": 85892592
+   },
+   "d2": {
+    "rank": 22,
+    "list_row": 22,
+    "name": "Mossad 007",
+    "P": 218534625,
+    "K": 3903110568,
+    "A": 91361592
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0013",
+    "canon": "Cookies",
+    "screen": "Cookies",
+    "rank": 27,
+    "P": 213790775,
+    "K": 24999876084,
+    "A": 1031925
+   },
+   "d2": {
+    "rank": 24,
+    "list_row": 24,
+    "name": "Cookies",
+    "P": 215834803,
+    "K": 26675785064,
+    "A": 154600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0018",
+    "canon": "ZVYAG",
+    "screen": "ZVYAG",
+    "rank": 26,
+    "P": 214429138,
+    "K": 23172528245,
+    "A": 2279800
+   },
+   "d2": {
+    "rank": 26,
+    "list_row": 26,
+    "name": "ZVYAG",
+    "P": 214591323,
+    "K": 24240579624,
+    "A": 7700800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0064",
+    "canon": "ОлежикА5",
+    "screen": "ОлежикА5",
+    "rank": 28,
+    "P": 212428549,
+    "K": 4464725918,
+    "A": 3080553
+   },
+   "d2": {
+    "rank": 51,
+    "list_row": 51,
+    "name": "ОлежикА5",
+    "P": 195041586,
+    "K": 4959655599,
+    "A": 8296354
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Морфей\"",
+   "d1": {
+    "id": "R350-0251",
+    "canon": "Морффей",
+    "screen": "Морфей",
+    "rank": 29,
+    "P": 211127713,
+    "K": 2474297973,
+    "A": 18344167
+   },
+   "d2": {
+    "rank": 53,
+    "list_row": 53,
+    "name": "Морфей",
+    "P": 192915696,
+    "K": 2541381790,
+    "A": 23817503
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0016",
+    "canon": "KenAROK",
+    "screen": "KenAROK",
+    "rank": 37,
+    "P": 206076933,
+    "K": 8020567685,
+    "A": 3161542
+   },
+   "d2": {
+    "rank": 27,
+    "list_row": 27,
+    "name": "KenAROK",
+    "P": 210847387,
+    "K": 8032203714,
+    "A": 8613442
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0108",
+    "canon": "DEATH isThe WAY",
+    "screen": "DEATH isThe WAY",
+    "rank": 31,
+    "P": 209385375,
+    "K": 1147024428,
+    "A": 8863500
+   },
+   "d2": {
+    "rank": 28,
+    "list_row": 28,
+    "name": "DEATH isThe WAY",
+    "P": 210838015,
+    "K": 1172188706,
+    "A": 14030500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0034",
+    "canon": "Be3yhunk",
+    "screen": "Be3vhunk",
+    "rank": 42,
+    "P": 201480532,
+    "K": 5653433812,
+    "A": 2661478
+   },
+   "d2": {
+    "rank": 30,
+    "list_row": 30,
+    "name": "Be3yhunk",
+    "P": 210636053,
+    "K": 5891283111,
+    "A": 8381365
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0024",
+    "canon": "SLOW DEATH",
+    "screen": "SLOW DEATH",
+    "rank": 41,
+    "P": 202221244,
+    "K": 4438502916,
+    "A": 22143642
+   },
+   "d2": {
+    "rank": 31,
+    "list_row": 31,
+    "name": "SLOW DEATH",
+    "P": 210057197,
+    "K": 4438502916,
+    "A": 27233742
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0083",
+    "canon": "Mardröm Draugr",
+    "screen": "Mardröm Draugr",
+    "rank": 32,
+    "P": 209166180,
+    "K": 6220846437,
+    "A": 1777018
+   },
+   "d2": {
+    "rank": 32,
+    "list_row": 32,
+    "name": "Mardröm Draugr",
+    "P": 209760340,
+    "K": 6220846437,
+    "A": 6274601
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0028",
+    "canon": "MarceLo",
+    "screen": "MarceLo",
+    "rank": 44,
+    "P": 201155992,
+    "K": 3749797760,
+    "A": 2494250
+   },
+   "d2": {
+    "rank": 33,
+    "list_row": 33,
+    "name": "MarceLo",
+    "P": 209271350,
+    "K": 3801259261,
+    "A": 9522663
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0081",
+    "canon": "Rusooo",
+    "screen": "Rusooo",
+    "rank": 38,
+    "P": 205142405,
+    "K": 11171386252,
+    "A": 2705500
+   },
+   "d2": {
+    "rank": 34,
+    "list_row": 34,
+    "name": "Rusooo",
+    "P": 209187749,
+    "K": 11486103777,
+    "A": 8081721
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0254",
+    "canon": "Grigoryan",
+    "screen": "GRIGORYAN",
+    "rank": 34,
+    "P": 207445345,
+    "K": 18042036121,
+    "A": 2750100
+   },
+   "d2": {
+    "rank": 35,
+    "list_row": 35,
+    "name": "GRIGORYAN",
+    "P": 208133710,
+    "K": 18851877762,
+    "A": 7847200
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0090",
+    "canon": "Thaunt",
+    "screen": "Thaunt",
+    "rank": 33,
+    "P": 207747641,
+    "K": 6260462049,
+    "A": 1965000
+   },
+   "d2": {
+    "rank": 39,
+    "list_row": 39,
+    "name": "Thaunt",
+    "P": 207086595,
+    "K": 6417799355,
+    "A": 7501300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0089",
+    "canon": "KOLOBOKK",
+    "screen": "KOLOBOKK",
+    "rank": 50,
+    "P": 193018402,
+    "K": 2366709232,
+    "A": 13373672
+   },
+   "d2": {
+    "rank": 36,
+    "list_row": 36,
+    "name": "KOLOBOKK",
+    "P": 207746108,
+    "K": 2485528089,
+    "A": 18653739
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0256",
+    "canon": "TRiSTAN",
+    "screen": "TRiSTAN",
+    "rank": 46,
+    "P": 196924333,
+    "K": 3391278244,
+    "A": 1404372
+   },
+   "d2": {
+    "rank": 37,
+    "list_row": 37,
+    "name": "TRiSTAN",
+    "P": 207724275,
+    "K": 3511870453,
+    "A": 6877327
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0058",
+    "canon": "Axe HongTrang",
+    "screen": "Axe HongTrang",
+    "rank": 35,
+    "P": 206616279,
+    "K": 4016851005,
+    "A": 3930700
+   },
+   "d2": {
+    "rank": 55,
+    "list_row": 55,
+    "name": "Axe HongTrang",
+    "P": 188878532,
+    "K": 4171460984,
+    "A": 9594800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0062",
+    "canon": "K25",
+    "screen": "K25",
+    "rank": 36,
+    "P": 206388397,
+    "K": 2393153724,
+    "A": 2985700
+   },
+   "d2": {
+    "rank": 47,
+    "list_row": 47,
+    "name": "K25",
+    "P": 197734881,
+    "K": 2468943305,
+    "A": 8180500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0051",
+    "canon": "Reggard",
+    "screen": "Reggard",
+    "rank": 39,
+    "P": 204977720,
+    "K": 6588017775,
+    "A": 5293400
+   },
+   "d2": {
+    "rank": 92,
+    "list_row": 92,
+    "name": "Reggard",
+    "P": 170523190,
+    "K": 7044538919,
+    "A": 10680300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0065",
+    "canon": "Urethral Queef",
+    "screen": "Urethral Queef",
+    "rank": 59,
+    "P": 187098136,
+    "K": 14475792972,
+    "A": 0
+   },
+   "d2": {
+    "rank": 40,
+    "list_row": 40,
+    "name": "Urethral Queef",
+    "P": 204798115,
+    "K": 14565053941,
+    "A": 5693400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0032",
+    "canon": "Phá Quân",
+    "screen": "Phá Quân",
+    "rank": 56,
+    "P": 188620076,
+    "K": 2457327326,
+    "A": 17971189
+   },
+   "d2": {
+    "rank": 41,
+    "list_row": 41,
+    "name": "Phá Quân",
+    "P": 203905652,
+    "K": 2828344029,
+    "A": 23261389
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0022",
+    "canon": "CoolFarm",
+    "screen": "CoolFarm",
+    "rank": 40,
+    "P": 202263895,
+    "K": 6881096928,
+    "A": 1238763
+   },
+   "d2": {
+    "rank": 48,
+    "list_row": 48,
+    "name": "CoolFarm",
+    "P": 197581337,
+    "K": 7274454622,
+    "A": 6720990
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0252",
+    "canon": "Dron B Kedax",
+    "screen": "Dron B Kedax",
+    "rank": 43,
+    "P": 201368346,
+    "K": 6719739443,
+    "A": 2586200
+   },
+   "d2": {
+    "rank": 43,
+    "list_row": 43,
+    "name": "Dron B Kedax",
+    "P": 200990095,
+    "K": 6993838498,
+    "A": 1899600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0038",
+    "canon": "SozYazarTpYapar",
+    "screen": "SozYazarTpYapar",
+    "rank": 53,
+    "P": 190998806,
+    "K": 13794550953,
+    "A": 309300
+   },
+   "d2": {
+    "rank": 42,
+    "list_row": 42,
+    "name": "SozYazarTpYapar",
+    "P": 201306858,
+    "K": 14982249601,
+    "A": 5605500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0086",
+    "canon": "Viettell",
+    "screen": "Viettell",
+    "rank": 60,
+    "P": 186237806,
+    "K": 3393944397,
+    "A": 2370743
+   },
+   "d2": {
+    "rank": 45,
+    "list_row": 45,
+    "name": "Viettell",
+    "P": 200381094,
+    "K": 3509157457,
+    "A": 7599227
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0033",
+    "canon": "Nephrite",
+    "screen": "Nephrite",
+    "rank": 106,
+    "P": 166097970,
+    "K": 10580483513,
+    "A": 196300
+   },
+   "d2": {
+    "rank": 46,
+    "list_row": 46,
+    "name": "Nephrite",
+    "P": 200002813,
+    "K": 11574090603,
+    "A": 5614200
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0061",
+    "canon": "FalconN",
+    "screen": "FalconN",
+    "rank": 45,
+    "P": 198064047,
+    "K": 2933502998,
+    "A": 4394623
+   },
+   "d2": {
+    "rank": 111,
+    "list_row": 111,
+    "name": "FalconN",
+    "P": 163315620,
+    "K": 3095875214,
+    "A": 309300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0070",
+    "canon": "Lord of Dragon",
+    "screen": "Lord of Dragon",
+    "rank": 47,
+    "P": 196180618,
+    "K": 5619223768,
+    "A": 2342100
+   },
+   "d2": {
+    "rank": 49,
+    "list_row": 49,
+    "name": "Lord of Dragon",
+    "P": 196385059,
+    "K": 5793824895,
+    "A": 7607600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0056",
+    "canon": "BeastofLebanon",
+    "screen": "BeastofLebanon",
+    "rank": 49,
+    "P": 193574214,
+    "K": 4405764727,
+    "A": 937900
+   },
+   "d2": {
+    "rank": 50,
+    "list_row": 50,
+    "name": "BeastofLebanon",
+    "P": 195604820,
+    "K": 4427040283,
+    "A": 6450700
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0052",
+    "canon": "MRS DEATH",
+    "screen": "MRS DEATH",
+    "rank": 64,
+    "P": 182460839,
+    "K": 3833202443,
+    "A": 2355500
+   },
+   "d2": {
+    "rank": 52,
+    "list_row": 52,
+    "name": "MRS DEATH",
+    "P": 193133018,
+    "K": 3833202443,
+    "A": 7500600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0079",
+    "canon": "Phong Anh Kiet",
+    "screen": "Phong Anh Kiet",
+    "rank": 51,
+    "P": 192335222,
+    "K": 2596703492,
+    "A": 2307739
+   },
+   "d2": {
+    "rank": 59,
+    "list_row": 59,
+    "name": "Phong Anh Kiet",
+    "P": 187146562,
+    "K": 2903488629,
+    "A": 7970261
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.4,
+   "name_evidence": false,
+   "competitors": 1,
+   "competitor_pairs": [
+    [
+     "R350-0044",
+     114
+    ]
+   ],
+   "pool_pairs_in_window": 6,
+   "neighbourhood_size": 33,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "unresolved",
+   "problems": [
+    "UNIQUENESS: FAILED"
+   ],
+   "note": "renamed (Pass 2): dPower +1.86%, dKP +4.9375%, name similarity 0.40, competitors 1, neighbourhood_size 33; UNIQUENESS: FAILED",
+   "d1": {
+    "id": "R350-0255",
+    "canon": "VasilyES",
+    "screen": "VasilyES",
+    "rank": 52,
+    "P": 191632070,
+    "K": 13258584732,
+    "A": 16431258
+   },
+   "d2": {
+    "rank": 57,
+    "list_row": 57,
+    "name": "FORSALE",
+    "P": 188059250,
+    "K": 13913232807,
+    "A": 21604358
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0075",
+    "canon": "Catler",
+    "screen": "Catler",
+    "rank": 54,
+    "P": 189089198,
+    "K": 3022504049,
+    "A": 3077614
+   },
+   "d2": {
+    "rank": 54,
+    "list_row": 54,
+    "name": "Catler",
+    "P": 190007536,
+    "K": 3138027307,
+    "A": 8222914
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0059",
+    "canon": "Mifeng",
+    "screen": "Mifeng",
+    "rank": 72,
+    "P": 179387334,
+    "K": 4005364173,
+    "A": 762300
+   },
+   "d2": {
+    "rank": 56,
+    "list_row": 56,
+    "name": "Mifeng",
+    "P": 188774993,
+    "K": 4107541106,
+    "A": 5932800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0053",
+    "canon": "Toroto",
+    "screen": "Toroto",
+    "rank": 55,
+    "P": 188662307,
+    "K": 4482578743,
+    "A": 932207
+   },
+   "d2": {
+    "rank": 60,
+    "list_row": 60,
+    "name": "Toroto",
+    "P": 187048927,
+    "K": 4753555213,
+    "A": 6164398
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0073",
+    "canon": "Grimmy",
+    "screen": "Grimmy",
+    "rank": 57,
+    "P": 188588430,
+    "K": 7367792451,
+    "A": 3233184
+   },
+   "d2": {
+    "rank": 61,
+    "list_row": 61,
+    "name": "Grimmy",
+    "P": 186244457,
+    "K": 7556537135,
+    "A": 8492784
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0049",
+    "canon": "v Roki v",
+    "screen": "v Roki v",
+    "rank": 58,
+    "P": 188373894,
+    "K": 4901206783,
+    "A": 2529570
+   },
+   "d2": {
+    "rank": 67,
+    "list_row": 67,
+    "name": "v Roki v",
+    "P": 180293626,
+    "K": 5142604955,
+    "A": 8002601
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0072",
+    "canon": "Tora",
+    "screen": "Tora",
+    "rank": 66,
+    "P": 181932188,
+    "K": 2453081527,
+    "A": 984100
+   },
+   "d2": {
+    "rank": 58,
+    "list_row": 58,
+    "name": "Tora",
+    "P": 187839198,
+    "K": 2549649880,
+    "A": 6708700
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0041",
+    "canon": "Элвис33",
+    "screen": "Элвис33",
+    "rank": 61,
+    "P": 184844969,
+    "K": 4890000182,
+    "A": 2689814
+   },
+   "d2": {
+    "rank": 73,
+    "list_row": 73,
+    "name": "Элвис33",
+    "P": 176708970,
+    "K": 5046136203,
+    "A": 8529551
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0078",
+    "canon": "A R",
+    "screen": "A R",
+    "rank": 63,
+    "P": 182573010,
+    "K": 4052206086,
+    "A": 1267294
+   },
+   "d2": {
+    "rank": 62,
+    "list_row": 62,
+    "name": "A R",
+    "P": 184434865,
+    "K": 4187836119,
+    "A": 6599349
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0080",
+    "canon": "Quantum",
+    "screen": "Quantum",
+    "rank": 62,
+    "P": 184219679,
+    "K": 1545433771,
+    "A": 2411431
+   },
+   "d2": {
+    "rank": 97,
+    "list_row": 97,
+    "name": "Quantum",
+    "P": 169283250,
+    "K": 1822168022,
+    "A": 7788820
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0163",
+    "canon": "ТОНИГАН",
+    "screen": "ТОНИГАН",
+    "rank": 65,
+    "P": 182447151,
+    "K": 1543312994,
+    "A": 2698607
+   },
+   "d2": {
+    "rank": 75,
+    "list_row": 75,
+    "name": "ТОНИГАН",
+    "P": 175890602,
+    "K": 1685132258,
+    "A": 8315531
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0050",
+    "canon": "Turbonik",
+    "screen": "Turbonik",
+    "rank": 79,
+    "P": 174717250,
+    "K": 3994822373,
+    "A": 1010869
+   },
+   "d2": {
+    "rank": 63,
+    "list_row": 63,
+    "name": "Turbonik",
+    "P": 181944159,
+    "K": 4059608751,
+    "A": 6666269
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0046",
+    "canon": "Beckett fett",
+    "screen": "Beckett fett",
+    "rank": 67,
+    "P": 181765293,
+    "K": 4144004731,
+    "A": 1145347
+   },
+   "d2": {
+    "rank": 102,
+    "list_row": 102,
+    "name": "Beckett fett",
+    "P": 166261954,
+    "K": 4317045746,
+    "A": 6677897
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"SosiPisoS\"",
+   "d1": {
+    "id": "R350-0276",
+    "canon": "contactmeboys",
+    "screen": "SosiPisoS",
+    "rank": 70,
+    "P": 180722688,
+    "K": 6837348301,
+    "A": 1507400
+   },
+   "d2": {
+    "rank": 64,
+    "list_row": 64,
+    "name": "SosiPisoS",
+    "P": 181664862,
+    "K": 6887842338,
+    "A": 7067000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0060",
+    "canon": "EternalDeath",
+    "screen": "EternalDeath",
+    "rank": 71,
+    "P": 180462621,
+    "K": 6249699906,
+    "A": 2256500
+   },
+   "d2": {
+    "rank": 65,
+    "list_row": 65,
+    "name": "EternalDeath",
+    "P": 181645961,
+    "K": 6249699906,
+    "A": 7372000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0097",
+    "canon": "Mintael",
+    "screen": "Mintael",
+    "rank": 68,
+    "P": 180990636,
+    "K": 1046275450,
+    "A": 2724800
+   },
+   "d2": {
+    "rank": 89,
+    "list_row": 89,
+    "name": "Mintael",
+    "P": 170981861,
+    "K": 1147122837,
+    "A": 8393400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"xxx LEGACY xxx\"",
+   "d1": {
+    "id": "R350-0103",
+    "canon": "NYC Gangz",
+    "screen": "xxx LEGACY xxx",
+    "rank": 69,
+    "P": 180785459,
+    "K": 1301606658,
+    "A": 4469223
+   },
+   "d2": {
+    "rank": 160,
+    "list_row": 160,
+    "name": "xxx LEGACY xxx",
+    "P": 141213537,
+    "K": 1468579367,
+    "A": 10000201
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0020",
+    "canon": "Belka",
+    "screen": "Belka",
+    "rank": 90,
+    "P": 171039786,
+    "K": 14158219037,
+    "A": 334164
+   },
+   "d2": {
+    "rank": 66,
+    "list_row": 66,
+    "name": "Belka",
+    "P": 180325522,
+    "K": 14521710643,
+    "A": 5952464
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0047",
+    "canon": "TOM DU",
+    "screen": "TOM DU",
+    "rank": 81,
+    "P": 172808518,
+    "K": 6108646113,
+    "A": 27648604
+   },
+   "d2": {
+    "rank": 68,
+    "list_row": 68,
+    "name": "TOM DU",
+    "P": 179292540,
+    "K": 6608472950,
+    "A": 32906604
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"brayan\"",
+   "d1": {
+    "id": "R350-0098",
+    "canon": "braya1",
+    "screen": "brayan",
+    "rank": 73,
+    "P": 179215156,
+    "K": 1477072922,
+    "A": 112169348
+   },
+   "d2": {
+    "rank": 88,
+    "list_row": 88,
+    "name": "brayan",
+    "P": 171089340,
+    "K": 1641853160,
+    "A": 117370739
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0029",
+    "canon": "GoJoeGo",
+    "screen": "GoJoeGo",
+    "rank": 74,
+    "P": 179028107,
+    "K": 11325020364,
+    "A": 967200
+   },
+   "d2": {
+    "rank": 69,
+    "list_row": 69,
+    "name": "GoJoeGo",
+    "P": 177742716,
+    "K": 12165791472,
+    "A": 6461300
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.86,
+   "name_evidence": true,
+   "competitors": 5,
+   "competitor_pairs": [
+    [
+     "R350-0106",
+     122
+    ],
+    [
+     "R350-0137",
+     121
+    ],
+    [
+     "R350-0128",
+     72
+    ],
+    [
+     "R350-0128",
+     122
+    ],
+    [
+     "R350-0128",
+     184
+    ]
+   ],
+   "pool_pairs_in_window": 9,
+   "neighbourhood_size": 148,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "needs_confirmation",
+   "problems": [],
+   "note": "renamed (Pass 2): dPower +0.51%, dKP +8.3198%, name similarity 0.86, competitors 5, neighbourhood_size 148",
+   "d1": {
+    "id": "R350-0106",
+    "canon": "ツ MiaMoR ツ",
+    "screen": "MiaMoR",
+    "rank": 75,
+    "P": 178070120,
+    "K": 1243230908,
+    "A": 2652300
+   },
+   "d2": {
+    "rank": 72,
+    "list_row": 72,
+    "name": "彡MiaMoR彡",
+    "P": 177163931,
+    "K": 1346665143,
+    "A": 7847251
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0124",
+    "canon": "l3omb",
+    "screen": "l3omb",
+    "rank": 76,
+    "P": 177996897,
+    "K": 1464153496,
+    "A": 2690357
+   },
+   "d2": {
+    "rank": 80,
+    "list_row": 80,
+    "name": "l3omb",
+    "P": 173912109,
+    "K": 1560780726,
+    "A": 7666099
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0257",
+    "canon": "SWS70",
+    "screen": "SWS70",
+    "rank": 77,
+    "P": 177311199,
+    "K": 4189154963,
+    "A": 11481166
+   },
+   "d2": {
+    "rank": 70,
+    "list_row": 70,
+    "name": "SWS70",
+    "P": 177510188,
+    "K": 4711360729,
+    "A": 17039132
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0045",
+    "canon": "DoraB",
+    "screen": "DoraB",
+    "rank": 83,
+    "P": 172516966,
+    "K": 4583950145,
+    "A": 1125100
+   },
+   "d2": {
+    "rank": 71,
+    "list_row": 71,
+    "name": "DoraB",
+    "P": 177418950,
+    "K": 4605189293,
+    "A": 5338400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0259",
+    "canon": "Fride",
+    "screen": "Fride",
+    "rank": 85,
+    "P": 171717139,
+    "K": 3941713116,
+    "A": 2763835
+   },
+   "d2": {
+    "rank": 74,
+    "list_row": 74,
+    "name": "Fride",
+    "P": 175981055,
+    "K": 4087735737,
+    "A": 8299288
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0063",
+    "canon": "T1 Tarek",
+    "screen": "T1 Tarek",
+    "rank": 94,
+    "P": 170349816,
+    "K": 2936725234,
+    "A": 1046100
+   },
+   "d2": {
+    "rank": 76,
+    "list_row": 76,
+    "name": "T1 Tarek",
+    "P": 175278034,
+    "K": 3082693770,
+    "A": 6072100
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0115",
+    "canon": "hab1st",
+    "screen": "llllllllll",
+    "rank": 78,
+    "P": 175137072,
+    "K": 2566176238,
+    "A": 1101900
+   },
+   "d2": {
+    "rank": 103,
+    "list_row": 103,
+    "name": "hab1st",
+    "P": 166084197,
+    "K": 2810989822,
+    "A": 6303500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0125",
+    "canon": "EzeKiel",
+    "screen": "EzeKiel",
+    "rank": 86,
+    "P": 171344000,
+    "K": 5492919461,
+    "A": 1124773
+   },
+   "d2": {
+    "rank": 77,
+    "list_row": 77,
+    "name": "EzeKiel",
+    "P": 175056045,
+    "K": 5664075692,
+    "A": 6703247
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0153",
+    "canon": "Leoo",
+    "screen": "Leoo",
+    "rank": 87,
+    "P": 171317753,
+    "K": 3503501295,
+    "A": 9488537
+   },
+   "d2": {
+    "rank": 78,
+    "list_row": 78,
+    "name": "Leoo",
+    "P": 174474072,
+    "K": 3566695842,
+    "A": 14343437
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0035",
+    "canon": "FLAMES",
+    "screen": "FLAMES",
+    "rank": 80,
+    "P": 174092160,
+    "K": 2706475182,
+    "A": 1299000
+   },
+   "d2": {
+    "rank": 115,
+    "list_row": 115,
+    "name": "FLAMES",
+    "P": 162085718,
+    "K": 3014512282,
+    "A": 6605740
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0105",
+    "canon": "DickeY",
+    "screen": "DickeY",
+    "rank": 88,
+    "P": 171160174,
+    "K": 6059018199,
+    "A": 2598669
+   },
+   "d2": {
+    "rank": 79,
+    "list_row": 79,
+    "name": "DickeY",
+    "P": 174088366,
+    "K": 6151695038,
+    "A": 8203898
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0159",
+    "canon": "KillaT",
+    "screen": "KillaT",
+    "rank": 99,
+    "P": 168375813,
+    "K": 8451526043,
+    "A": 2997826
+   },
+   "d2": {
+    "rank": 81,
+    "list_row": 81,
+    "name": "KillaT",
+    "P": 173900760,
+    "K": 8742980206,
+    "A": 8037726
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0260",
+    "canon": "FallenAngel",
+    "screen": "FallenAngel",
+    "rank": 92,
+    "P": 170559237,
+    "K": 4647436353,
+    "A": 1287900
+   },
+   "d2": {
+    "rank": 82,
+    "list_row": 82,
+    "name": "FallenAngel",
+    "P": 173550318,
+    "K": 4649373072,
+    "A": 6478330
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0120",
+    "canon": "Noixa",
+    "screen": "Noixa",
+    "rank": 82,
+    "P": 172531600,
+    "K": 3604155491,
+    "A": 10598207
+   },
+   "d2": {
+    "rank": 106,
+    "list_row": 106,
+    "name": "Noixa",
+    "P": 164992038,
+    "K": 4000781943,
+    "A": 16006643
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0077",
+    "canon": "Inspector Crow",
+    "screen": "Inspector Crow",
+    "rank": 110,
+    "P": 164532187,
+    "K": 3892163151,
+    "A": 1047800
+   },
+   "d2": {
+    "rank": 83,
+    "list_row": 83,
+    "name": "Inspector Crow",
+    "P": 172509524,
+    "K": 3959353923,
+    "A": 261300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0187",
+    "canon": "D R A G 0 N",
+    "screen": "D R A G 0 N",
+    "rank": 84,
+    "P": 172370069,
+    "K": 3230155992,
+    "A": 2184100
+   },
+   "d2": {
+    "rank": 93,
+    "list_row": 93,
+    "name": "D R A G 0 N",
+    "P": 170444362,
+    "K": 3377996234,
+    "A": 7293509
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0071",
+    "canon": "Công Đạo",
+    "screen": "Công Đạo",
+    "rank": 112,
+    "P": 162514461,
+    "K": 3854069882,
+    "A": 2100509
+   },
+   "d2": {
+    "rank": 84,
+    "list_row": 84,
+    "name": "Công Đạo",
+    "P": 172214547,
+    "K": 4004376654,
+    "A": 7432609
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0037",
+    "canon": "Phúc XO",
+    "screen": "Phúc XO",
+    "rank": 102,
+    "P": 167073500,
+    "K": 3250424559,
+    "A": 386164
+   },
+   "d2": {
+    "rank": 85,
+    "list_row": 85,
+    "name": "Phúc XO",
+    "P": 171885672,
+    "K": 3455674265,
+    "A": 7261398
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0076",
+    "canon": "peacefall",
+    "screen": "peacefall",
+    "rank": 96,
+    "P": 169239081,
+    "K": 4262489608,
+    "A": 3139467
+   },
+   "d2": {
+    "rank": 86,
+    "list_row": 86,
+    "name": "peacefall",
+    "P": 171567063,
+    "K": 4411034115,
+    "A": 8936913
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0158",
+    "canon": "Mumford",
+    "screen": "Mumford",
+    "rank": 113,
+    "P": 162325376,
+    "K": 524605967,
+    "A": 4770120
+   },
+   "d2": {
+    "rank": 87,
+    "list_row": 87,
+    "name": "Mumford",
+    "P": 171453350,
+    "K": 595302384,
+    "A": 11818612
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.78,
+   "name_evidence": true,
+   "competitors": 1,
+   "competitor_pairs": [
+    [
+     "R350-0255",
+     57
+    ]
+   ],
+   "pool_pairs_in_window": 9,
+   "neighbourhood_size": 33,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "needs_confirmation",
+   "problems": [],
+   "note": "renamed (Pass 2): dPower +5.27%, dKP +7.4807%, name similarity 0.78, competitors 1, neighbourhood_size 33",
+   "d1": {
+    "id": "R350-0044",
+    "canon": "KatalonEc",
+    "screen": "Хам",
+    "rank": 89,
+    "P": 171125067,
+    "K": 11688531277,
+    "A": 2583700
+   },
+   "d2": {
+    "rank": 114,
+    "list_row": 114,
+    "name": "KatälønEc",
+    "P": 162108161,
+    "K": 12562916923,
+    "A": 5239300
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0130",
+    "canon": "KaRaSu",
+    "screen": "KaRaSu",
+    "rank": 97,
+    "P": 168605899,
+    "K": 1947676140,
+    "A": 2264100
+   },
+   "d2": {
+    "rank": 90,
+    "list_row": 90,
+    "name": "KaRaSu",
+    "P": 170729343,
+    "K": 1989693775,
+    "A": 7574700
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0154",
+    "canon": "Kenvin Tai",
+    "screen": "Kenvin Tai",
+    "rank": 91,
+    "P": 170716307,
+    "K": 1233290057,
+    "A": 2435500
+   },
+   "d2": {
+    "rank": 100,
+    "list_row": 100,
+    "name": "Kenvin Tai",
+    "P": 168589118,
+    "K": 1261959344,
+    "A": 7431400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0074",
+    "canon": "Simēply",
+    "screen": "Simeply 3k usd",
+    "rank": 93,
+    "P": 170421285,
+    "K": 5731292873,
+    "A": 643300
+   },
+   "d2": {
+    "rank": 91,
+    "list_row": 91,
+    "name": "Simēply",
+    "P": 170550635,
+    "K": 5731292873,
+    "A": 3381600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0135",
+    "canon": "Sir",
+    "screen": "S i r",
+    "rank": 103,
+    "P": 167010259,
+    "K": 1474874854,
+    "A": 1714400
+   },
+   "d2": {
+    "rank": 94,
+    "list_row": 94,
+    "name": "S i r",
+    "P": 170390906,
+    "K": 1519260984,
+    "A": 6382900
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0126",
+    "canon": "Barcode",
+    "screen": "Barcode",
+    "rank": 95,
+    "P": 170097489,
+    "K": 3125379285,
+    "A": 37664436
+   },
+   "d2": {
+    "rank": 105,
+    "list_row": 105,
+    "name": "Barcode",
+    "P": 165271023,
+    "K": 3201798869,
+    "A": 42666229
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0200",
+    "canon": "o0oHackDiep68",
+    "screen": "o0oHackDiep68",
+    "rank": 100,
+    "P": 167773073,
+    "K": 1439976648,
+    "A": 201600
+   },
+   "d2": {
+    "rank": 95,
+    "list_row": 95,
+    "name": "o0oHackDiep68",
+    "P": 169950222,
+    "K": 1475414874,
+    "A": 5589463
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0101",
+    "canon": "Vietgangz",
+    "screen": "Vietgangz",
+    "rank": 101,
+    "P": 167678540,
+    "K": 2911274073,
+    "A": 2196100
+   },
+   "d2": {
+    "rank": 96,
+    "list_row": 96,
+    "name": "Vietgangz",
+    "P": 169537874,
+    "K": 3051474639,
+    "A": 7563400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0042",
+    "canon": "Axe Ex Mashina",
+    "screen": "Axe Ex Mashina",
+    "rank": 122,
+    "P": 158263485,
+    "K": 11154523864,
+    "A": 345453
+   },
+   "d2": {
+    "rank": 98,
+    "list_row": 98,
+    "name": "Axe Ex Mashina",
+    "P": 169179112,
+    "K": 11318053336,
+    "A": 5689012
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0055",
+    "canon": "BRAVE",
+    "screen": "BRAVE",
+    "rank": 104,
+    "P": 166819741,
+    "K": 6937985989,
+    "A": 2064000
+   },
+   "d2": {
+    "rank": 99,
+    "list_row": 99,
+    "name": "BRAVE",
+    "P": 168906098,
+    "K": 7706519488,
+    "A": 7075800
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.33,
+   "name_evidence": false,
+   "competitors": 5,
+   "competitor_pairs": [
+    [
+     "R350-0106",
+     72
+    ],
+    [
+     "R350-0106",
+     122
+    ],
+    [
+     "R350-0128",
+     72
+    ],
+    [
+     "R350-0128",
+     122
+    ],
+    [
+     "R350-0128",
+     184
+    ]
+   ],
+   "pool_pairs_in_window": 9,
+   "neighbourhood_size": 148,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "unresolved",
+   "problems": [
+    "UNIQUENESS: FAILED"
+   ],
+   "note": "renamed (Pass 2): dPower +5.06%, dKP +6.8388%, name similarity 0.33, competitors 5, neighbourhood_size 148; UNIQUENESS: FAILED",
+   "d1": {
+    "id": "R350-0137",
+    "canon": "YouKnow",
+    "screen": "El vengador",
+    "rank": 98,
+    "P": 168542080,
+    "K": 1451224535,
+    "A": 2030671
+   },
+   "d2": {
+    "rank": 121,
+    "list_row": 121,
+    "name": "XxBlodreinaxX",
+    "P": 160014756,
+    "K": 1550470372,
+    "A": 7329371
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0165",
+    "canon": "ioRi yaGami",
+    "screen": "ioRi yaGami",
+    "rank": 111,
+    "P": 163534791,
+    "K": 7675524214,
+    "A": 1254974
+   },
+   "d2": {
+    "rank": 101,
+    "list_row": 101,
+    "name": "ioRi yaGami",
+    "P": 168235590,
+    "K": 8105289166,
+    "A": 6340339
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0113",
+    "canon": "Okeanisa",
+    "screen": "Okeanisa",
+    "rank": 105,
+    "P": 166472557,
+    "K": 1137758451,
+    "A": 3043763
+   },
+   "d2": {
+    "rank": 104,
+    "list_row": 104,
+    "name": "Okeanisa",
+    "P": 165472331,
+    "K": 1195175238,
+    "A": 8266163
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0091",
+    "canon": "Peace",
+    "screen": "Peace",
+    "rank": 107,
+    "P": 166079995,
+    "K": 4634772358,
+    "A": 3004277
+   },
+   "d2": {
+    "rank": 108,
+    "list_row": 108,
+    "name": "Peace",
+    "P": 164022827,
+    "K": 5245077628,
+    "A": 8310377
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Griffin\"",
+   "d1": {
+    "id": "R350-0145",
+    "canon": "l Griffin l",
+    "screen": "Griffin",
+    "rank": 108,
+    "P": 165470091,
+    "K": 3323162385,
+    "A": 1911800
+   },
+   "d2": {
+    "rank": 107,
+    "list_row": 107,
+    "name": "Griffin",
+    "P": 164873195,
+    "K": 3585892657,
+    "A": 819800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0209",
+    "canon": "AHT",
+    "screen": "AHT",
+    "rank": 109,
+    "P": 164783820,
+    "K": 2805518356,
+    "A": 2687200
+   },
+   "d2": {
+    "rank": 118,
+    "list_row": 118,
+    "name": "AHT",
+    "P": 161183091,
+    "K": 2901122785,
+    "A": 8430108
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0261",
+    "canon": "BORYA ROCKSTAR",
+    "screen": "llllllllllll",
+    "rank": 119,
+    "P": 159861173,
+    "K": 6088253619,
+    "A": 2466600
+   },
+   "d2": {
+    "rank": 109,
+    "list_row": 109,
+    "name": "BORYA ROCKSTAR",
+    "P": 163725972,
+    "K": 6247165742,
+    "A": 7784200
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0142",
+    "canon": "Simona",
+    "screen": "Simona",
+    "rank": 139,
+    "P": 152271568,
+    "K": 7822501703,
+    "A": 1133500
+   },
+   "d2": {
+    "rank": 110,
+    "list_row": 110,
+    "name": "Simona",
+    "P": 163454801,
+    "K": 8013669736,
+    "A": 6372100
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0131",
+    "canon": "Viddar160",
+    "screen": "Viddar160",
+    "rank": 123,
+    "P": 156863646,
+    "K": 722928282,
+    "A": 2765041
+   },
+   "d2": {
+    "rank": 112,
+    "list_row": 112,
+    "name": "Viddar160",
+    "P": 163107245,
+    "K": 779410518,
+    "A": 8247610
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0100",
+    "canon": "Cokon 1000",
+    "screen": "Cokon 1000",
+    "rank": 114,
+    "P": 162293531,
+    "K": 2386083339,
+    "A": 2803551
+   },
+   "d2": {
+    "rank": 165,
+    "list_row": 165,
+    "name": "Cokon 1000",
+    "P": 138640915,
+    "K": 2618088295,
+    "A": 8158985
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0175",
+    "canon": "Bối Bối",
+    "screen": "Bối Bối",
+    "rank": 141,
+    "P": 150173043,
+    "K": 1109549505,
+    "A": 2216600
+   },
+   "d2": {
+    "rank": 113,
+    "list_row": 113,
+    "name": "Bối Bối",
+    "P": 162226976,
+    "K": 1171159682,
+    "A": 7334600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0111",
+    "canon": "ДаНуНа",
+    "screen": "ДаНуНа",
+    "rank": 118,
+    "P": 160238541,
+    "K": 2299513447,
+    "A": 2569448
+   },
+   "d2": {
+    "rank": 116,
+    "list_row": 116,
+    "name": "ДаНуНа",
+    "P": 161701443,
+    "K": 2418891950,
+    "A": 8315728
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0114",
+    "canon": "nirr",
+    "screen": "nirr",
+    "rank": 134,
+    "P": 153322600,
+    "K": 4297496916,
+    "A": 2479762
+   },
+   "d2": {
+    "rank": 117,
+    "list_row": 117,
+    "name": "nirr",
+    "P": 161567409,
+    "K": 4495162937,
+    "A": 7897676
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0084",
+    "canon": "UHTRED BR",
+    "screen": "UHTRED BR",
+    "rank": 115,
+    "P": 161527538,
+    "K": 3693645210,
+    "A": 1129200
+   },
+   "d2": {
+    "rank": 155,
+    "list_row": 155,
+    "name": "UHTRED BR",
+    "P": 142088201,
+    "K": 3868591946,
+    "A": 8211309
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0127",
+    "canon": "RemarkNess",
+    "screen": "RemarkNess",
+    "rank": 116,
+    "P": 160880014,
+    "K": 1696056625,
+    "A": 2058700
+   },
+   "d2": {
+    "rank": 123,
+    "list_row": 123,
+    "name": "RemarkNess",
+    "P": 158828400,
+    "K": 1869926235,
+    "A": 7583600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0262",
+    "canon": "VALN",
+    "screen": "VALN",
+    "rank": 117,
+    "P": 160773142,
+    "K": 1574412030,
+    "A": 11283061
+   },
+   "d2": {
+    "rank": 119,
+    "list_row": 119,
+    "name": "VALN",
+    "P": 160610116,
+    "K": 1935806503,
+    "A": 17042704
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0093",
+    "canon": "Barb",
+    "screen": "Barb",
+    "rank": 126,
+    "P": 155609112,
+    "K": 19478598265,
+    "A": 2026600
+   },
+   "d2": {
+    "rank": 120,
+    "list_row": 120,
+    "name": "Barb",
+    "P": 160034192,
+    "K": 19519127081,
+    "A": 1460600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0067",
+    "canon": "Bonk",
+    "screen": "Bonk",
+    "rank": 120,
+    "P": 159642240,
+    "K": 4284742373,
+    "A": 2176243
+   },
+   "d2": {
+    "rank": 125,
+    "list_row": 125,
+    "name": "Bonk",
+    "P": 155510264,
+    "K": 4361010651,
+    "A": 7627243
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.33,
+   "name_evidence": false,
+   "competitors": 4,
+   "competitor_pairs": [
+    [
+     "R350-0106",
+     72
+    ],
+    [
+     "R350-0137",
+     121
+    ],
+    [
+     "R350-0128",
+     72
+    ],
+    [
+     "R350-0128",
+     184
+    ]
+   ],
+   "pool_pairs_in_window": 7,
+   "neighbourhood_size": 148,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "unresolved",
+   "problems": [
+    "UNIQUENESS: FAILED"
+   ],
+   "note": "renamed (Pass 2): dPower +3.35%, dKP +5.3883%, name similarity 0.33, competitors 4, neighbourhood_size 148; UNIQUENESS: FAILED",
+   "d1": {
+    "id": "R350-0128",
+    "canon": "LaLand",
+    "screen": "Laland",
+    "rank": 129,
+    "P": 154236327,
+    "K": 1328645856,
+    "A": 2199320
+   },
+   "d2": {
+    "rank": 122,
+    "list_row": 122,
+    "name": "MR BIn",
+    "P": 159587341,
+    "K": 1400237801,
+    "A": 7040020
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0161",
+    "canon": "QuangChau",
+    "screen": "QuangChau",
+    "rank": 121,
+    "P": 158640406,
+    "K": 1763289065,
+    "A": 2664746
+   },
+   "d2": {
+    "rank": 129,
+    "list_row": 129,
+    "name": "QuangChau",
+    "P": 153331910,
+    "K": 2102380481,
+    "A": 9658791
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0156",
+    "canon": "ТиарА",
+    "screen": "ТиарА",
+    "rank": 124,
+    "P": 156838080,
+    "K": 868716093,
+    "A": 1704148
+   },
+   "d2": {
+    "rank": 134,
+    "list_row": 134,
+    "name": "ТиарА",
+    "P": 150906354,
+    "K": 942486421,
+    "A": 7077948
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0164",
+    "canon": "Nuca",
+    "screen": "[?]",
+    "rank": 125,
+    "P": 155657960,
+    "K": 2410107672,
+    "A": 2715409
+   },
+   "d2": {
+    "rank": 124,
+    "list_row": 124,
+    "name": "Nuca",
+    "P": 155866667,
+    "K": 2456029895,
+    "A": 9608109
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0148",
+    "canon": "nephew",
+    "screen": "nephew",
+    "rank": 127,
+    "P": 155482371,
+    "K": 3238457342,
+    "A": 17450565
+   },
+   "d2": {
+    "rank": 130,
+    "list_row": 130,
+    "name": "nephew",
+    "P": 152024505,
+    "K": 3323438366,
+    "A": 4574100
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0087",
+    "canon": "Mjølner",
+    "screen": "Mjølner",
+    "rank": 128,
+    "P": 154854758,
+    "K": 1189916896,
+    "A": 39131098
+   },
+   "d2": {
+    "rank": 149,
+    "list_row": 149,
+    "name": "Mjølner",
+    "P": 145654634,
+    "K": 1285154429,
+    "A": 44642796
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0122",
+    "canon": "54oLeNkA54",
+    "screen": "54oLeNkA54",
+    "rank": 136,
+    "P": 153042730,
+    "K": 1190356560,
+    "A": 2691874
+   },
+   "d2": {
+    "rank": 126,
+    "list_row": 126,
+    "name": "54oLeNkA54",
+    "P": 154660533,
+    "K": 1252856729,
+    "A": 7593390
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0258",
+    "canon": "UNITY",
+    "screen": "UNITY",
+    "rank": 166,
+    "P": 141073341,
+    "K": 3125473353,
+    "A": 2474200
+   },
+   "d2": {
+    "rank": 127,
+    "list_row": 127,
+    "name": "UNITY",
+    "P": 154187462,
+    "K": 3533086899,
+    "A": 1411619
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"RenatDoc\"",
+   "d1": {
+    "id": "R350-0104",
+    "canon": "RenatĐộc",
+    "screen": "RenatDoc",
+    "rank": 130,
+    "P": 153902061,
+    "K": 6546394422,
+    "A": 1019400
+   },
+   "d2": {
+    "rank": 132,
+    "list_row": 132,
+    "name": "RenatDoc",
+    "P": 151554686,
+    "K": 6695502544,
+    "A": 6108999
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0188",
+    "canon": "RAIJIN",
+    "screen": "RAIJIN",
+    "rank": 148,
+    "P": 146799546,
+    "K": 9740377193,
+    "A": 1230600
+   },
+   "d2": {
+    "rank": 128,
+    "list_row": 128,
+    "name": "RAIJIN",
+    "P": 153794774,
+    "K": 10963710958,
+    "A": 6536414
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0167",
+    "canon": "Cros",
+    "screen": "Cros",
+    "rank": 132,
+    "P": 153785231,
+    "K": 908249943,
+    "A": 61578080
+   },
+   "d2": {
+    "rank": 163,
+    "list_row": 163,
+    "name": "Cros",
+    "P": 140524234,
+    "K": 1034803492,
+    "A": 66633680
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0132",
+    "canon": "RusVikingGirl",
+    "screen": "RusVikingGirl",
+    "rank": 133,
+    "P": 153551804,
+    "K": 2930205789,
+    "A": 4580256
+   },
+   "d2": {
+    "rank": 135,
+    "list_row": 135,
+    "name": "RusVikingGirl",
+    "P": 150702275,
+    "K": 3039469722,
+    "A": 9936153
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0119",
+    "canon": "Quang Vi",
+    "screen": "Quang Vi",
+    "rank": 135,
+    "P": 153133829,
+    "K": 2025951727,
+    "A": 2235700
+   },
+   "d2": {
+    "rank": 142,
+    "list_row": 142,
+    "name": "Quang Vi",
+    "P": 149319131,
+    "K": 2244910394,
+    "A": 7143517
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0117",
+    "canon": "Herooo",
+    "screen": "Herooo",
+    "rank": 137,
+    "P": 152814203,
+    "K": 1588978961,
+    "A": 2676509
+   },
+   "d2": {
+    "rank": 138,
+    "list_row": 138,
+    "name": "Herooo",
+    "P": 149936519,
+    "K": 1651408594,
+    "A": 8056347
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0082",
+    "canon": "Nastenblsh",
+    "screen": "Omgmygold",
+    "rank": 138,
+    "P": 152390698,
+    "K": 6039344583,
+    "A": 48880545
+   },
+   "d2": {
+    "rank": 156,
+    "list_row": 156,
+    "name": "Nastenblsh",
+    "P": 142054633,
+    "K": 6333244500,
+    "A": 54569736
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0265",
+    "canon": "KRONUS",
+    "screen": "KRONUS",
+    "rank": 142,
+    "P": 150134250,
+    "K": 1531912232,
+    "A": 2548700
+   },
+   "d2": {
+    "rank": 131,
+    "list_row": 131,
+    "name": "KRONUS",
+    "P": 151649261,
+    "K": 1615974654,
+    "A": 7912919
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0068",
+    "canon": "zapekanka",
+    "screen": "zapekanka",
+    "rank": 152,
+    "P": 145596113,
+    "K": 3432353708,
+    "A": 2488897
+   },
+   "d2": {
+    "rank": 133,
+    "list_row": 133,
+    "name": "zapekanka",
+    "P": 151411062,
+    "K": 3566527619,
+    "A": 7852197
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0102",
+    "canon": "MR HuyCuong90",
+    "screen": "MR HuyCuong90",
+    "rank": 140,
+    "P": 150350027,
+    "K": 2154753468,
+    "A": 4851783
+   },
+   "d2": {
+    "rank": 136,
+    "list_row": 136,
+    "name": "MR HuyCuong90",
+    "P": 150393083,
+    "K": 2316248252,
+    "A": 10007638
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0138",
+    "canon": "Naineti",
+    "screen": "Naineti",
+    "rank": 143,
+    "P": 149299332,
+    "K": 1256309479,
+    "A": 1963165
+   },
+   "d2": {
+    "rank": 137,
+    "list_row": 137,
+    "name": "Naineti",
+    "P": 150232810,
+    "K": 1268515448,
+    "A": 6843865
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0179",
+    "canon": "Surgeon OfDeath",
+    "screen": "Surgeon OfDeath",
+    "rank": 153,
+    "P": 145377497,
+    "K": 3540735226,
+    "A": 30980658
+   },
+   "d2": {
+    "rank": 139,
+    "list_row": 139,
+    "name": "Surgeon OfDeath",
+    "P": 149605721,
+    "K": 3584602395,
+    "A": 36144218
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0095",
+    "canon": "AMAK",
+    "screen": "AMAK",
+    "rank": 154,
+    "P": 145244641,
+    "K": 5365942447,
+    "A": 57000
+   },
+   "d2": {
+    "rank": 140,
+    "list_row": 140,
+    "name": "AMAK",
+    "P": 149471219,
+    "K": 5572288562,
+    "A": 2862900
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0196",
+    "canon": "Lucid Dream",
+    "screen": "Lucid Dream",
+    "rank": 147,
+    "P": 148198206,
+    "K": 3235622159,
+    "A": 2479100
+   },
+   "d2": {
+    "rank": 141,
+    "list_row": 141,
+    "name": "Lucid Dream",
+    "P": 149382128,
+    "K": 3323723968,
+    "A": 5022129
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0264",
+    "canon": "Vladislav",
+    "screen": "Vladislav",
+    "rank": 144,
+    "P": 148646136,
+    "K": 3865051161,
+    "A": 2668363
+   },
+   "d2": {
+    "rank": 171,
+    "list_row": 171,
+    "name": "Vladislav",
+    "P": 135488804,
+    "K": 4210468847,
+    "A": 3434677
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0116",
+    "canon": "Tinuviel",
+    "screen": "Tinuviel",
+    "rank": 149,
+    "P": 146749202,
+    "K": 1516648033,
+    "A": 106855537
+   },
+   "d2": {
+    "rank": 143,
+    "list_row": 143,
+    "name": "Tinuviel",
+    "P": 148584462,
+    "K": 1561091085,
+    "A": 112355459
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0092",
+    "canon": "MeLioDas",
+    "screen": "MeLioDas",
+    "rank": 145,
+    "P": 148473827,
+    "K": 1376360560,
+    "A": 1067813
+   },
+   "d2": {
+    "rank": 151,
+    "list_row": 151,
+    "name": "MeLioDas",
+    "P": 144598471,
+    "K": 1490399463,
+    "A": 6186676
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0109",
+    "canon": "Starry Nights",
+    "screen": "Starry Nights",
+    "rank": 158,
+    "P": 143183246,
+    "K": 2900502760,
+    "A": 20593609
+   },
+   "d2": {
+    "rank": 144,
+    "list_row": 144,
+    "name": "Starry Nights",
+    "P": 148371543,
+    "K": 3019941458,
+    "A": 25447209
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0152",
+    "canon": "XxLilithxX",
+    "screen": "XxLilithxX",
+    "rank": 146,
+    "P": 148279022,
+    "K": 2057232405,
+    "A": 156163
+   },
+   "d2": {
+    "rank": 147,
+    "list_row": 147,
+    "name": "XxLilithxX",
+    "P": 146284532,
+    "K": 2230525018,
+    "A": 5394194
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Enem\"",
+   "d1": {
+    "id": "R350-0160",
+    "canon": "ENèM",
+    "screen": "Enem",
+    "rank": 174,
+    "P": 133474340,
+    "K": 4287048232,
+    "A": 11991397
+   },
+   "d2": {
+    "rank": 145,
+    "list_row": 145,
+    "name": "Enem",
+    "P": 147170842,
+    "K": 4963108967,
+    "A": 17518997
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0121",
+    "canon": "FAKEINSHIT",
+    "screen": "FAKEINSHIT",
+    "rank": 159,
+    "P": 142982268,
+    "K": 2151782345,
+    "A": 2303699
+   },
+   "d2": {
+    "rank": 146,
+    "list_row": 146,
+    "name": "FAKEINSHIT",
+    "P": 146697069,
+    "K": 2243264268,
+    "A": 7373007
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Анютка\"",
+   "d1": {
+    "id": "R350-0183",
+    "canon": "Layla",
+    "screen": "Анютка",
+    "rank": 150,
+    "P": 146251871,
+    "K": 1498761080,
+    "A": 1920600
+   },
+   "d2": {
+    "rank": 157,
+    "list_row": 157,
+    "name": "Анютка",
+    "P": 141891823,
+    "K": 1532866041,
+    "A": 7227700
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0099",
+    "canon": "Peegee",
+    "screen": "Peegee",
+    "rank": 151,
+    "P": 145917778,
+    "K": 1963710909,
+    "A": 4818966
+   },
+   "d2": {
+    "rank": 161,
+    "list_row": 161,
+    "name": "Peegee",
+    "P": 140872616,
+    "K": 2080367925,
+    "A": 11756866
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0133",
+    "canon": "ТагилРу",
+    "screen": "ТагилРу",
+    "rank": 161,
+    "P": 142344197,
+    "K": 1334990632,
+    "A": 894400
+   },
+   "d2": {
+    "rank": 148,
+    "list_row": 148,
+    "name": "ТагилРу",
+    "P": 145840790,
+    "K": 1460184741,
+    "A": 8142576
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0136",
+    "canon": "x Kraken x",
+    "screen": "x Kraken x",
+    "rank": 155,
+    "P": 145017597,
+    "K": 2141923741,
+    "A": 2705014
+   },
+   "d2": {
+    "rank": 167,
+    "list_row": 167,
+    "name": "x Kraken x",
+    "P": 137666999,
+    "K": 2283855423,
+    "A": 7930262
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0146",
+    "canon": "FishツKa",
+    "screen": "FishツKa",
+    "rank": 156,
+    "P": 144866177,
+    "K": 732396463,
+    "A": 39278834
+   },
+   "d2": {
+    "rank": 150,
+    "list_row": 150,
+    "name": "FishツKa",
+    "P": 144805227,
+    "K": 768974895,
+    "A": 44587216
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0112",
+    "canon": "zklmn",
+    "screen": "zklmn",
+    "rank": 168,
+    "P": 138521781,
+    "K": 1877079549,
+    "A": 2156273
+   },
+   "d2": {
+    "rank": 152,
+    "list_row": 152,
+    "name": "zklmn",
+    "P": 144210706,
+    "K": 1957084421,
+    "A": 7024357
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0173",
+    "canon": "Witch",
+    "screen": "Witch",
+    "rank": 170,
+    "P": 136049061,
+    "K": 3526311056,
+    "A": 1138500
+   },
+   "d2": {
+    "rank": 153,
+    "list_row": 153,
+    "name": "Witch",
+    "P": 143844212,
+    "K": 3588038377,
+    "A": 6603395
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0186",
+    "canon": "Rebel Valkyrie",
+    "screen": "Rebel Valkyrie",
+    "rank": 157,
+    "P": 143745766,
+    "K": 3171913209,
+    "A": 2037435
+   },
+   "d2": {
+    "rank": 158,
+    "list_row": 158,
+    "name": "Rebel Valkyrie",
+    "P": 141795760,
+    "K": 3297019815,
+    "A": 7181135
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0141",
+    "canon": "MarQ",
+    "screen": "MarQ",
+    "rank": 160,
+    "P": 142490905,
+    "K": 1523951349,
+    "A": 2172843
+   },
+   "d2": {
+    "rank": 172,
+    "list_row": 172,
+    "name": "MarQ",
+    "P": 135425656,
+    "K": 1602434511,
+    "A": 7352133
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0171",
+    "canon": "KanaeL",
+    "screen": "KanaeL",
+    "rank": 165,
+    "P": 141210728,
+    "K": 903079443,
+    "A": 2380503
+   },
+   "d2": {
+    "rank": 154,
+    "list_row": 154,
+    "name": "KanaeL",
+    "P": 142340258,
+    "K": 974302557,
+    "A": 7719143
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0212",
+    "canon": "Katrin195",
+    "screen": "Katrin195",
+    "rank": 162,
+    "P": 141831285,
+    "K": 524477208,
+    "A": 2295100
+   },
+   "d2": {
+    "rank": 159,
+    "list_row": 159,
+    "name": "Katrin195",
+    "P": 141319412,
+    "K": 555359372,
+    "A": 9342841
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0151",
+    "canon": "Ma 5asaK",
+    "screen": "Ma 5asaK",
+    "rank": 163,
+    "P": 141316151,
+    "K": 1535997299,
+    "A": 1662800
+   },
+   "d2": {
+    "rank": 176,
+    "list_row": 176,
+    "name": "Ma 5asaK",
+    "P": 133267336,
+    "K": 1693508783,
+    "A": 6525700
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0096",
+    "canon": "Dima 1",
+    "screen": "Dima 1",
+    "rank": 164,
+    "P": 141213640,
+    "K": 1864155593,
+    "A": 95642645
+   },
+   "d2": {
+    "rank": 166,
+    "list_row": 166,
+    "name": "Dima 1",
+    "P": 137856350,
+    "K": 1919038963,
+    "A": 100967831
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0181",
+    "canon": "Mqmr",
+    "screen": "Mqmr",
+    "rank": 167,
+    "P": 140656053,
+    "K": 4813427709,
+    "A": 1004681
+   },
+   "d2": {
+    "rank": 185,
+    "list_row": 185,
+    "name": "Mqmr",
+    "P": 125542157,
+    "K": 5477064815,
+    "A": 7879188
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0182",
+    "canon": "xxx KABUTO xxx",
+    "screen": "xxx KABUTO xxx",
+    "rank": 169,
+    "P": 138112181,
+    "K": 918859949,
+    "A": 71998788
+   },
+   "d2": {
+    "rank": 162,
+    "list_row": 162,
+    "name": "xxx KABUTO xxx",
+    "P": 140555839,
+    "K": 933328767,
+    "A": 77234088
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0185",
+    "canon": "hugoelse",
+    "screen": "hugoelse",
+    "rank": 173,
+    "P": 133561590,
+    "K": 5855613493,
+    "A": 2484117
+   },
+   "d2": {
+    "rank": 164,
+    "list_row": 164,
+    "name": "hugoelse",
+    "P": 138687054,
+    "K": 6066217999,
+    "A": 8178455
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0144",
+    "canon": "Macabeyi",
+    "screen": "Macabeyi",
+    "rank": 185,
+    "P": 129222168,
+    "K": 4694892057,
+    "A": 2149000
+   },
+   "d2": {
+    "rank": 168,
+    "list_row": 168,
+    "name": "Macabeyi",
+    "P": 136822164,
+    "K": 5105469186,
+    "A": 7611000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0263",
+    "canon": "Winchesterr",
+    "screen": "Winchesterr",
+    "rank": 176,
+    "P": 133047883,
+    "K": 3389825533,
+    "A": 11594300
+   },
+   "d2": {
+    "rank": 169,
+    "list_row": 169,
+    "name": "Winchesterr",
+    "P": 136721748,
+    "K": 3543190260,
+    "A": 16861600
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0057",
+    "canon": "So1o",
+    "screen": "So1o",
+    "rank": 177,
+    "P": 132054977,
+    "K": 14824047651,
+    "A": 898730
+   },
+   "d2": {
+    "rank": 170,
+    "list_row": 170,
+    "name": "So1o",
+    "P": 136125346,
+    "K": 14947878540,
+    "A": 6223517
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0069",
+    "canon": "Còi",
+    "screen": "Còi",
+    "rank": 171,
+    "P": 134981659,
+    "K": 3762256858,
+    "A": 1291700
+   },
+   "d2": {
+    "rank": 173,
+    "list_row": 173,
+    "name": "Còi",
+    "P": 134155916,
+    "K": 4349223724,
+    "A": 2443100
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0176",
+    "canon": "Cold Blood",
+    "screen": "Cold Blood",
+    "rank": 172,
+    "P": 134429529,
+    "K": 1682031837,
+    "A": 9030400
+   },
+   "d2": {
+    "rank": 174,
+    "list_row": 174,
+    "name": "Cold Blood",
+    "P": 133768594,
+    "K": 1767449295,
+    "A": 15897000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0123",
+    "canon": "Doc7Ragnar",
+    "screen": "Doc7Ragnar",
+    "rank": 180,
+    "P": 130694842,
+    "K": 1092289931,
+    "A": 2380142
+   },
+   "d2": {
+    "rank": 175,
+    "list_row": 175,
+    "name": "Doc7Ragnar",
+    "P": 133437771,
+    "K": 1119470434,
+    "A": 7666342
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0269",
+    "canon": "Veto4ka",
+    "screen": "Veto4ka",
+    "rank": 175,
+    "P": 133408332,
+    "K": 1142319532,
+    "A": 4362338
+   },
+   "d2": {
+    "rank": 179,
+    "list_row": 179,
+    "name": "Veto4ka",
+    "P": 131073963,
+    "K": 1252044210,
+    "A": 9687214
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0274",
+    "canon": "KsuKoX",
+    "screen": "KsuKoX",
+    "rank": 190,
+    "P": 122455282,
+    "K": 1274700373,
+    "A": 1733300
+   },
+   "d2": {
+    "rank": 177,
+    "list_row": 177,
+    "name": "KsuKoX",
+    "P": 133009577,
+    "K": 1337800178,
+    "A": 7163058
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0170",
+    "canon": "Пуша",
+    "screen": "Пуша",
+    "rank": 178,
+    "P": 131662878,
+    "K": 2967143846,
+    "A": 1294200
+   },
+   "d2": {
+    "rank": 183,
+    "list_row": 183,
+    "name": "Пуша",
+    "P": 126161003,
+    "K": 3239602107,
+    "A": 6968200
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0192",
+    "canon": "kwitchypoo",
+    "screen": "kwitchypoo",
+    "rank": 179,
+    "P": 131336442,
+    "K": 1299934591,
+    "A": 1938358
+   },
+   "d2": {
+    "rank": 182,
+    "list_row": 182,
+    "name": "kwitchypoo",
+    "P": 128208967,
+    "K": 1361776570,
+    "A": 7421658
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0273",
+    "canon": "Lara4ka",
+    "screen": "Lara4ka",
+    "rank": 184,
+    "P": 129545046,
+    "K": 833235401,
+    "A": 2446500
+   },
+   "d2": {
+    "rank": 178,
+    "list_row": 178,
+    "name": "Lara4ka",
+    "P": 131231405,
+    "K": 885823076,
+    "A": 9091000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0271",
+    "canon": "Tyr Olafsson",
+    "screen": "Tyr Olafsson",
+    "rank": 181,
+    "P": 130106221,
+    "K": 6250611256,
+    "A": 2000200
+   },
+   "d2": {
+    "rank": 192,
+    "list_row": 192,
+    "name": "Tyr Olafsson",
+    "P": 115362005,
+    "K": 6475505947,
+    "A": 793400
+   }
+  },
+  {
+   "mtype": "renamed",
+   "pass": 2,
+   "name_similarity": 0.78,
+   "name_evidence": true,
+   "competitors": 0,
+   "competitor_pairs": [],
+   "pool_pairs_in_window": 11,
+   "neighbourhood_size": 16,
+   "stable_across_ceilings": true,
+   "artefact": false,
+   "status": "needs_confirmation",
+   "problems": [],
+   "note": "renamed (Pass 2): dPower +3.97%, dKP +11.3381%, name similarity 0.78, competitors 0, neighbourhood_size 16",
+   "d1": {
+    "id": "R350-0195",
+    "canon": "MicroZvyagovna",
+    "screen": "llllllllllll",
+    "rank": 182,
+    "P": 129857751,
+    "K": 947315611,
+    "A": 2421800
+   },
+   "d2": {
+    "rank": 186,
+    "list_row": 186,
+    "name": "Zvyagovna",
+    "P": 124704641,
+    "K": 1054722800,
+    "A": 7624800
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0189",
+    "canon": "Деонисс",
+    "screen": "Деонисс",
+    "rank": 183,
+    "P": 129693096,
+    "K": 893559223,
+    "A": 1918900
+   },
+   "d2": {
+    "rank": 180,
+    "list_row": 180,
+    "name": "Деонисс",
+    "P": 128543085,
+    "K": 960693994,
+    "A": 7152000
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0272",
+    "canon": "викинг 22",
+    "screen": "викинг 22",
+    "rank": 189,
+    "P": 125244439,
+    "K": 3724835519,
+    "A": 2616933
+   },
+   "d2": {
+    "rank": 181,
+    "list_row": 181,
+    "name": "викинг 22",
+    "P": 128310639,
+    "K": 3762924093,
+    "A": 9438824
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0270",
+    "canon": "Bec",
+    "screen": "Bec",
+    "rank": 186,
+    "P": 128190714,
+    "K": 3353244305,
+    "A": 1253900
+   },
+   "d2": {
+    "rank": 188,
+    "list_row": 188,
+    "name": "Bec",
+    "P": 122314496,
+    "K": 3518420560,
+    "A": 6923900
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0267",
+    "canon": "Severo",
+    "screen": "Severo",
+    "rank": 188,
+    "P": 126942733,
+    "K": 1314485832,
+    "A": 2520700
+   },
+   "d2": {
+    "rank": 187,
+    "list_row": 187,
+    "name": "Severo",
+    "P": 123445106,
+    "K": 1463960179,
+    "A": 7368400
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0169",
+    "canon": "Anton152",
+    "screen": "Anton152",
+    "rank": 194,
+    "P": 115263437,
+    "K": 671121461,
+    "A": 20899651
+   },
+   "d2": {
+    "rank": 189,
+    "list_row": 189,
+    "name": "Anton152",
+    "P": 120072080,
+    "K": 681071233,
+    "A": 26121111
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0210",
+    "canon": "DaVoRa",
+    "screen": "DaVoRa",
+    "rank": 193,
+    "P": 115935804,
+    "K": 1061619669,
+    "A": 28876732
+   },
+   "d2": {
+    "rank": 190,
+    "list_row": 190,
+    "name": "DaVoRa",
+    "P": 119997169,
+    "K": 1134934891,
+    "A": 34291532
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"Leader392837282\"",
+   "d1": {
+    "id": "R350-0193",
+    "canon": "leader362717362",
+    "screen": "Leader392837282",
+    "rank": 192,
+    "P": 116194581,
+    "K": 1395295007,
+    "A": 1128500
+   },
+   "d2": {
+    "rank": 194,
+    "list_row": 194,
+    "name": "Leader392837282",
+    "P": 107490299,
+    "K": 1519923630,
+    "A": 4256500
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0197",
+    "canon": "PrincessSunless",
+    "screen": "PrincessSunless",
+    "rank": 195,
+    "P": 105100762,
+    "K": 382961502,
+    "A": 2174196
+   },
+   "d2": {
+    "rank": 193,
+    "list_row": 193,
+    "name": "PrincessSunless",
+    "P": 108105099,
+    "K": 386499261,
+    "A": 7338296
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"kira mean count\"",
+   "d1": {
+    "id": "R350-0217",
+    "canon": "kira21",
+    "screen": "kira mean count",
+    "rank": 197,
+    "P": 86072981,
+    "K": 506357478,
+    "A": 3640200
+   },
+   "d2": {
+    "rank": 195,
+    "list_row": 195,
+    "name": "kira mean count",
+    "P": 91542908,
+    "K": 516899016,
+    "A": 0
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0198",
+    "canon": "Баночка",
+    "screen": "Баночка",
+    "rank": 196,
+    "P": 88592161,
+    "K": 110780163,
+    "A": 37122354
+   },
+   "d2": {
+    "rank": 196,
+    "list_row": 196,
+    "name": "Баночка",
+    "P": 88979379,
+    "K": 110780163,
+    "A": 42640443
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0277",
+    "canon": "Nasty junior",
+    "screen": "Nasty junior",
+    "rank": 198,
+    "P": 59068156,
+    "K": 15237101,
+    "A": 1581417
+   },
+   "d2": {
+    "rank": 198,
+    "list_row": 198,
+    "name": "Nasty junior",
+    "P": 59520958,
+    "K": 15237101,
+    "A": 7312013
+   }
+  },
+  {
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via canonical",
+   "d1": {
+    "id": "R350-0281",
+    "canon": "Legion X",
+    "screen": "Legion X",
+    "rank": 199,
+    "P": 46912836,
+    "K": 93809943,
+    "A": 0
+   },
+   "d2": {
+    "rank": 200,
+    "list_row": 200,
+    "name": "Legion X",
+    "P": 44370376,
+    "K": 102627101,
+    "A": 1573100
+   }
+  }
+ ],
+ "departures": [
+  {
+   "evidence_type": "A",
+   "evidence": "Power falls between D2 rows 127 UNITY (154,187,462) and 128 RAIJIN (153,794,774), observed adjacent in the same panel: YES",
+   "d1": {
+    "id": "R350-0107",
+    "canon": "SPUDIman",
+    "screen": "SPUDIman",
+    "rank": 131,
+    "P": 153898205,
+    "K": 1086618365,
+    "A": 2485100
+   }
+  },
+  {
+   "evidence_type": "A",
+   "evidence": "Power falls between D2 rows 182 kwitchypoo (128,208,967) and 183 Пуша (126,161,003), observed adjacent in the same panel: YES",
+   "d1": {
+    "id": "R350-0268",
+    "canon": "Ksatras",
+    "screen": "Ksatras",
+    "rank": 187,
+    "P": 127725821,
+    "K": 2109147715,
+    "A": 1538866
+   }
+  },
+  {
+   "evidence_type": "A",
+   "evidence": "Power falls between D2 rows 190 DaVoRa (119,997,169) and 191 Legion XI (118,207,583), observed adjacent in the same panel: YES",
+   "d1": {
+    "id": "R350-0275",
+    "canon": "dimon29epta",
+    "screen": "dimon29epta",
+    "rank": 191,
+    "P": 119015229,
+    "K": 3236827577,
+    "A": 136700
+   }
+  }
+ ],
+ "d2_only": [
+  {
+   "excluded": false,
+   "exclude_reason": null,
+   "rejoin_candidates": [
+    {
+     "id": "R350-0194",
+     "name": "NET SOE DJSTAR",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 6.262,
+     "pct_per_day": 0.07,
+     "dPower_pct": 2.97,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0139",
+     "name": "VotTakVot",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 20.466,
+     "pct_per_day": 0.23,
+     "dPower_pct": -17.68,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0166",
+     "name": "RoryWest",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 20.839,
+     "pct_per_day": 0.234,
+     "dPower_pct": -4.76,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0168",
+     "name": "Nana阿阿",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 26.354,
+     "pct_per_day": 0.296,
+     "dPower_pct": -11.98,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0178",
+     "name": "Cute foggy",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 35.792,
+     "pct_per_day": 0.402,
+     "dPower_pct": -9.14,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    }
+   ],
+   "name_in_recent_notes": false,
+   "d2": {
+    "rank": 184,
+    "list_row": 184,
+    "name": "SEXY COOKIE 2",
+    "P": 125545954,
+    "K": 1460986712,
+    "A": 212700
+   }
+  },
+  {
+   "excluded": false,
+   "exclude_reason": null,
+   "rejoin_candidates": [
+    {
+     "id": "R350-0218",
+     "name": "Avendor",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 2.981,
+     "pct_per_day": 0.033,
+     "dPower_pct": 2.96,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0180",
+     "name": "Boroda 40 Rus",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 4.462,
+     "pct_per_day": 0.05,
+     "dPower_pct": -15.4,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0241",
+     "name": "BonniE义Cookie",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 14.237,
+     "pct_per_day": 0.16,
+     "dPower_pct": 50.89,
+     "other_d2_rows_pointing_here": [
+      197
+     ],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0205",
+     "name": "ArKi",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 15.723,
+     "pct_per_day": 0.177,
+     "dPower_pct": -26.71,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0235",
+     "name": "Легионx",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 20.768,
+     "pct_per_day": 0.233,
+     "dPower_pct": 2.0,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    }
+   ],
+   "name_in_recent_notes": false,
+   "d2": {
+    "rank": 191,
+    "list_row": 191,
+    "name": "Legion XI",
+    "P": 118207583,
+    "K": 457391301,
+    "A": 1702800
+   }
+  },
+  {
+   "excluded": false,
+   "exclude_reason": null,
+   "rejoin_candidates": [
+    {
+     "id": "R350-0241",
+     "name": "BonniE义Cookie",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 2.723,
+     "pct_per_day": 0.031,
+     "dPower_pct": -3.84,
+     "other_d2_rows_pointing_here": [
+      191
+     ],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0216",
+     "name": "Джамбо123",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 26.45,
+     "pct_per_day": 0.297,
+     "dPower_pct": -30.89,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0246",
+     "name": "FEiiN",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 29.474,
+     "pct_per_day": 0.331,
+     "dPower_pct": -23.64,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0239",
+     "name": "Легион67",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 69.21,
+     "pct_per_day": 0.778,
+     "dPower_pct": 10.32,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0219",
+     "name": "Ultralisk",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 108.057,
+     "pct_per_day": 1.214,
+     "dPower_pct": -6.48,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    }
+   ],
+   "name_in_recent_notes": false,
+   "d2": {
+    "rank": 197,
+    "list_row": 197,
+    "name": "SEXY COOKIE",
+    "P": 75328851,
+    "K": 411293351,
+    "A": 2419000
+   }
+  },
+  {
+   "excluded": false,
+   "exclude_reason": null,
+   "rejoin_candidates": [
+    {
+     "id": "R350-0243",
+     "name": "легион4",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 0.201,
+     "pct_per_day": 0.002,
+     "dPower_pct": 3.79,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0237",
+     "name": "Veterok116",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 13.302,
+     "pct_per_day": 0.149,
+     "dPower_pct": -18.24,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0221",
+     "name": "Крез",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 55.612,
+     "pct_per_day": 0.625,
+     "dPower_pct": -14.36,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0222",
+     "name": "MirrKa",
+     "last_seen": "2026-08-24",
+     "days": 102,
+     "dKP_pct": 76.659,
+     "pct_per_day": 0.752,
+     "dPower_pct": 0.3,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    },
+    {
+     "id": "R350-0244",
+     "name": "Троцкий",
+     "last_seen": "2026-09-06",
+     "days": 89,
+     "dKP_pct": 261.615,
+     "pct_per_day": 2.939,
+     "dPower_pct": 30.37,
+     "other_d2_rows_pointing_here": [],
+     "confirmed": false,
+     "rejected": false
+    }
+   ],
+   "name_in_recent_notes": false,
+   "d2": {
+    "rank": 199,
+    "list_row": 199,
+    "name": "легион4",
+    "P": 56348472,
+    "K": 95559947,
+    "A": 1636100
+   }
+  }
+ ],
+ "anomalies": [
+  {
+   "kind": "act_reset",
+   "detail": "Act 5,200 -> 1,000 (leave/rejoin?)",
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"WithLove\"",
+   "d1": {
+    "id": "R350-0011",
+    "canon": "Anew27",
+    "screen": "WithLove",
+    "rank": 23,
+    "P": 221037106,
+    "K": 15911419728,
+    "A": 5200
+   },
+   "d2": {
+    "rank": 29,
+    "list_row": 29,
+    "name": "WithLove",
+    "P": 210666666,
+    "K": 16962265160,
+    "A": 1000
+   }
+  },
+  {
+   "kind": "power_drop_gt20",
+   "detail": "Power -21.9% (normal for a heavy fighter; KP did not drop)",
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"xxx LEGACY xxx\"",
+   "d1": {
+    "id": "R350-0103",
+    "canon": "NYC Gangz",
+    "screen": "xxx LEGACY xxx",
+    "rank": 69,
+    "P": 180785459,
+    "K": 1301606658,
+    "A": 4469223
+   },
+   "d2": {
+    "rank": 160,
+    "list_row": 160,
+    "name": "xxx LEGACY xxx",
+    "P": 141213537,
+    "K": 1468579367,
+    "A": 10000201
+   }
+  },
+  {
+   "kind": "act_reset",
+   "detail": "Act 3,640,200 -> 0 (leave/rejoin?)",
+   "mtype": "exact",
+   "pass": 1,
+   "status": "confirmed",
+   "note": "Exact name match (Pass 1) via alias screen name \"kira mean count\"",
+   "d1": {
+    "id": "R350-0217",
+    "canon": "kira21",
+    "screen": "kira mean count",
+    "rank": 197,
+    "P": 86072981,
+    "K": 506357478,
+    "A": 3640200
+   },
+   "d2": {
+    "rank": 195,
+    "list_row": 195,
+    "name": "kira mean count",
+    "P": 91542908,
+    "K": 516899016,
+    "A": 0
+   }
+  }
+ ]
+}
