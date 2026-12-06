@@ -21,8 +21,8 @@
   "act_reset_signal_usable": true,
   "ratios": {
    "pass1_rate": 0.95,
-   "turnover": 0.035,
-   "pool_size": 90
+   "turnover": 0.015,
+   "pool_size": 54
   },
   "special_day_mode": false,
   "migration_flag": false,
@@ -37,7 +37,7 @@
    "D1 == matched + D1-only": true,
    "D2 == D1 - left + new (+excluded)": true
   },
-  "decisions_file": null
+  "decisions_file": "B_0412/cmp/decisions.json"
  },
  "checks": {
   "power_strictly_decreasing_in_list_order": true,
@@ -1380,7 +1380,7 @@
    "neighbourhood_size": 33,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "unresolved",
+   "status": "confirmed",
    "problems": [
     "UNIQUENESS: FAILED"
    ],
@@ -1868,7 +1868,7 @@
    "pass": 2,
    "name_similarity": 0.86,
    "name_evidence": true,
-   "competitors": 5,
+   "competitors": 4,
    "competitor_pairs": [
     [
      "R350-0106",
@@ -1885,19 +1885,15 @@
     [
      "R350-0128",
      122
-    ],
-    [
-     "R350-0128",
-     184
     ]
    ],
-   "pool_pairs_in_window": 9,
+   "pool_pairs_in_window": 8,
    "neighbourhood_size": 148,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "needs_confirmation",
+   "status": "confirmed",
    "problems": [],
-   "note": "renamed (Pass 2): dPower +0.51%, dKP +8.3198%, name similarity 0.86, competitors 5, neighbourhood_size 148",
+   "note": "renamed (Pass 2): dPower +0.51%, dKP +8.3198%, name similarity 0.86, competitors 4, neighbourhood_size 148",
    "d1": {
     "id": "R350-0106",
     "canon": "ツ MiaMoR ツ",
@@ -2365,11 +2361,11 @@
      57
     ]
    ],
-   "pool_pairs_in_window": 9,
+   "pool_pairs_in_window": 8,
    "neighbourhood_size": 33,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "needs_confirmation",
+   "status": "confirmed",
    "problems": [],
    "note": "renamed (Pass 2): dPower +5.27%, dKP +7.4807%, name similarity 0.78, competitors 1, neighbourhood_size 33",
    "d1": {
@@ -2602,7 +2598,7 @@
    "pass": 2,
    "name_similarity": 0.33,
    "name_evidence": false,
-   "competitors": 5,
+   "competitors": 4,
    "competitor_pairs": [
     [
      "R350-0106",
@@ -2619,21 +2615,17 @@
     [
      "R350-0128",
      122
-    ],
-    [
-     "R350-0128",
-     184
     ]
    ],
-   "pool_pairs_in_window": 9,
+   "pool_pairs_in_window": 8,
    "neighbourhood_size": 148,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "unresolved",
+   "status": "confirmed",
    "problems": [
     "UNIQUENESS: FAILED"
    ],
-   "note": "renamed (Pass 2): dPower +5.06%, dKP +6.8388%, name similarity 0.33, competitors 5, neighbourhood_size 148; UNIQUENESS: FAILED",
+   "note": "renamed (Pass 2): dPower +5.06%, dKP +6.8388%, name similarity 0.33, competitors 4, neighbourhood_size 148; UNIQUENESS: FAILED",
    "d1": {
     "id": "R350-0137",
     "canon": "YouKnow",
@@ -3048,7 +3040,7 @@
    "pass": 2,
    "name_similarity": 0.33,
    "name_evidence": false,
-   "competitors": 4,
+   "competitors": 3,
    "competitor_pairs": [
     [
      "R350-0106",
@@ -3061,21 +3053,17 @@
     [
      "R350-0128",
      72
-    ],
-    [
-     "R350-0128",
-     184
     ]
    ],
-   "pool_pairs_in_window": 7,
+   "pool_pairs_in_window": 6,
    "neighbourhood_size": 148,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "unresolved",
+   "status": "confirmed",
    "problems": [
     "UNIQUENESS: FAILED"
    ],
-   "note": "renamed (Pass 2): dPower +3.35%, dKP +5.3883%, name similarity 0.33, competitors 4, neighbourhood_size 148; UNIQUENESS: FAILED",
+   "note": "renamed (Pass 2): dPower +3.35%, dKP +5.3883%, name similarity 0.33, competitors 3, neighbourhood_size 148; UNIQUENESS: FAILED",
    "d1": {
     "id": "R350-0128",
     "canon": "LaLand",
@@ -4389,11 +4377,11 @@
    "name_evidence": true,
    "competitors": 0,
    "competitor_pairs": [],
-   "pool_pairs_in_window": 11,
+   "pool_pairs_in_window": 10,
    "neighbourhood_size": 16,
    "stable_across_ceilings": true,
    "artefact": false,
-   "status": "needs_confirmation",
+   "status": "confirmed",
    "problems": [],
    "note": "renamed (Pass 2): dPower +3.97%, dKP +11.3381%, name similarity 0.78, competitors 0, neighbourhood_size 16",
    "d1": {
@@ -4734,8 +4722,8 @@
  ],
  "d2_only": [
   {
-   "excluded": false,
-   "exclude_reason": null,
+   "excluded": true,
+   "exclude_reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
    "rejoin_candidates": [
     {
      "id": "R350-0194",
@@ -4747,7 +4735,7 @@
      "dPower_pct": 2.97,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0139",
@@ -4759,7 +4747,7 @@
      "dPower_pct": -17.68,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0166",
@@ -4771,7 +4759,7 @@
      "dPower_pct": -4.76,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0168",
@@ -4783,7 +4771,7 @@
      "dPower_pct": -11.98,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0178",
@@ -4795,7 +4783,7 @@
      "dPower_pct": -9.14,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     }
    ],
    "name_in_recent_notes": false,
@@ -4809,8 +4797,8 @@
    }
   },
   {
-   "excluded": false,
-   "exclude_reason": null,
+   "excluded": true,
+   "exclude_reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
    "rejoin_candidates": [
     {
      "id": "R350-0218",
@@ -4822,7 +4810,7 @@
      "dPower_pct": 2.96,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0180",
@@ -4834,7 +4822,7 @@
      "dPower_pct": -15.4,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0241",
@@ -4848,7 +4836,7 @@
       197
      ],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0205",
@@ -4860,7 +4848,7 @@
      "dPower_pct": -26.71,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0235",
@@ -4872,7 +4860,7 @@
      "dPower_pct": 2.0,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     }
    ],
    "name_in_recent_notes": false,
@@ -4886,8 +4874,8 @@
    }
   },
   {
-   "excluded": false,
-   "exclude_reason": null,
+   "excluded": true,
+   "exclude_reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
    "rejoin_candidates": [
     {
      "id": "R350-0241",
@@ -4901,7 +4889,7 @@
       191
      ],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0216",
@@ -4913,7 +4901,7 @@
      "dPower_pct": -30.89,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0246",
@@ -4925,7 +4913,7 @@
      "dPower_pct": -23.64,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0239",
@@ -4937,7 +4925,7 @@
      "dPower_pct": 10.32,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0219",
@@ -4949,7 +4937,7 @@
      "dPower_pct": -6.48,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     }
    ],
    "name_in_recent_notes": false,
@@ -4963,8 +4951,8 @@
    }
   },
   {
-   "excluded": false,
-   "exclude_reason": null,
+   "excluded": true,
+   "exclude_reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
    "rejoin_candidates": [
     {
      "id": "R350-0243",
@@ -4976,7 +4964,7 @@
      "dPower_pct": 3.79,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0237",
@@ -4988,7 +4976,7 @@
      "dPower_pct": -18.24,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0221",
@@ -5000,7 +4988,7 @@
      "dPower_pct": -14.36,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0222",
@@ -5012,7 +5000,7 @@
      "dPower_pct": 0.3,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     },
     {
      "id": "R350-0244",
@@ -5024,7 +5012,7 @@
      "dPower_pct": 30.37,
      "other_d2_rows_pointing_here": [],
      "confirmed": false,
-     "rejected": false
+     "rejected": true
     }
    ],
    "name_in_recent_notes": false,

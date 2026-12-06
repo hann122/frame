@@ -1,0 +1,188 @@
+{
+  "capture_date_confirmed": true,
+  "ui_count": 200,
+  "confirmed_pairs": [
+    {
+      "d1_id": "R350-0106",
+      "d2_rank": 72,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    },
+    {
+      "d1_id": "R350-0044",
+      "d2_rank": 114,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    },
+    {
+      "d1_id": "R350-0195",
+      "d2_rank": 186,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    },
+    {
+      "d1_id": "R350-0255",
+      "d2_rank": 57,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    },
+    {
+      "d1_id": "R350-0137",
+      "d2_rank": 121,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    },
+    {
+      "d1_id": "R350-0128",
+      "d2_rank": 122,
+      "said": "chốt nhé, build DB đi",
+      "date": "2026-12-06"
+    }
+  ],
+  "rejected_pairs": [],
+  "confirmed_rejoins": [],
+  "rejected_rejoins": [
+    {
+      "id": "R350-0194",
+      "d2_rank": 184,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0139",
+      "d2_rank": 184,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0166",
+      "d2_rank": 184,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0168",
+      "d2_rank": 184,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0178",
+      "d2_rank": 184,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0218",
+      "d2_rank": 191,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0180",
+      "d2_rank": 191,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0241",
+      "d2_rank": 191,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0205",
+      "d2_rank": 191,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0235",
+      "d2_rank": 191,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0241",
+      "d2_rank": 197,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0216",
+      "d2_rank": 197,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0246",
+      "d2_rank": 197,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0239",
+      "d2_rank": 197,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0219",
+      "d2_rank": 197,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0243",
+      "d2_rank": 199,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0237",
+      "d2_rank": 199,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0221",
+      "d2_rank": 199,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0222",
+      "d2_rank": 199,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "R350-0244",
+      "d2_rank": 199,
+      "said": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc",
+      "date": "2026-12-06"
+    }
+  ],
+  "exclude_d2": [
+    {
+      "d2_rank": 184,
+      "reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc"
+    },
+    {
+      "d2_rank": 191,
+      "reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc"
+    },
+    {
+      "d2_rank": 197,
+      "reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc"
+    },
+    {
+      "d2_rank": 199,
+      "reason": "4 cái acc Sexy cookies, legion với nernoh gì đó thì ko đưa vào cũng đc"
+    }
+  ],
+  "departures_confirmed": true,
+  "canonical_renames": [],
+  "snapshot_note_extra": "",
+  "note_i18n": {}
+}
