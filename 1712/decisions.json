@@ -1,0 +1,689 @@
+{
+ "capture_date_confirmed": true,
+ "ui_count": 170,
+ "confirmed_pairs": [
+  {
+   "d1_id": "R350-0255",
+   "d2_rank": 32,
+   "said": "2 cặp đổi tên ok",
+   "date": "2026-12-17"
+  },
+  {
+   "d1_id": "R350-0276",
+   "d2_rank": 45,
+   "said": "2 cặp đổi tên ok",
+   "date": "2026-12-17"
+  }
+ ],
+ "rejected_pairs": [],
+ "confirmed_rejoins": [
+  {
+   "id": "R350-0205",
+   "d2_rank": 44,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0203",
+   "d2_rank": 52,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0143",
+   "d2_rank": 68,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0155",
+   "d2_rank": 91,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0174",
+   "d2_rank": 93,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0172",
+   "d2_rank": 111,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0162",
+   "d2_rank": 122,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0266",
+   "d2_rank": 127,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0218",
+   "d2_rank": 147,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  }
+ ],
+ "rejected_rejoins": [
+  {
+   "id": "R350-0215",
+   "d2_rank": 44,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0214",
+   "d2_rank": 44,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0207",
+   "d2_rank": 44,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0208",
+   "d2_rank": 44,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0150",
+   "d2_rank": 52,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0174",
+   "d2_rank": 52,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0110",
+   "d2_rank": 52,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0245",
+   "d2_rank": 52,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0213",
+   "d2_rank": 68,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0085",
+   "d2_rank": 68,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0162",
+   "d2_rank": 68,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0140",
+   "d2_rank": 68,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0191",
+   "d2_rank": 91,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0247",
+   "d2_rank": 91,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0249",
+   "d2_rank": 91,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0190",
+   "d2_rank": 91,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0206",
+   "d2_rank": 93,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0204",
+   "d2_rank": 93,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0150",
+   "d2_rank": 93,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0203",
+   "d2_rank": 93,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0218",
+   "d2_rank": 111,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0180",
+   "d2_rank": 111,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0205",
+   "d2_rank": 111,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0235",
+   "d2_rank": 111,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0085",
+   "d2_rank": 122,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0140",
+   "d2_rank": 122,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0157",
+   "d2_rank": 122,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0206",
+   "d2_rank": 122,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0177",
+   "d2_rank": 127,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0155",
+   "d2_rank": 140,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0191",
+   "d2_rank": 140,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0247",
+   "d2_rank": 140,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0249",
+   "d2_rank": 140,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0190",
+   "d2_rank": 140,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0194",
+   "d2_rank": 146,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0139",
+   "d2_rank": 146,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0166",
+   "d2_rank": 146,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0168",
+   "d2_rank": 146,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0178",
+   "d2_rank": 146,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0172",
+   "d2_rank": 147,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0180",
+   "d2_rank": 147,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0205",
+   "d2_rank": 147,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0235",
+   "d2_rank": 147,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0218",
+   "d2_rank": 153,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0180",
+   "d2_rank": 153,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0241",
+   "d2_rank": 153,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0205",
+   "d2_rank": 153,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0235",
+   "d2_rank": 153,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0238",
+   "d2_rank": 157,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0240",
+   "d2_rank": 157,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0242",
+   "d2_rank": 157,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0220",
+   "d2_rank": 157,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 157,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0241",
+   "d2_rank": 158,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0235",
+   "d2_rank": 158,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0216",
+   "d2_rank": 158,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0246",
+   "d2_rank": 158,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0239",
+   "d2_rank": 158,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0240",
+   "d2_rank": 159,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0242",
+   "d2_rank": 159,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0220",
+   "d2_rank": 159,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 159,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 159,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0221",
+   "d2_rank": 160,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0222",
+   "d2_rank": 160,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0240",
+   "d2_rank": 161,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0242",
+   "d2_rank": 161,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0220",
+   "d2_rank": 161,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 161,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 161,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0219",
+   "d2_rank": 162,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0238",
+   "d2_rank": 162,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0224",
+   "d2_rank": 162,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0240",
+   "d2_rank": 162,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0242",
+   "d2_rank": 162,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0239",
+   "d2_rank": 163,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0279",
+   "d2_rank": 163,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0219",
+   "d2_rank": 163,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0238",
+   "d2_rank": 163,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0224",
+   "d2_rank": 163,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 164,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 164,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0237",
+   "d2_rank": 164,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0221",
+   "d2_rank": 164,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0222",
+   "d2_rank": 164,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 166,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0237",
+   "d2_rank": 166,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0221",
+   "d2_rank": 166,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0222",
+   "d2_rank": 166,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0220",
+   "d2_rank": 167,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 167,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 167,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0237",
+   "d2_rank": 167,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0244",
+   "d2_rank": 168,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0224",
+   "d2_rank": 170,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0220",
+   "d2_rank": 170,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0223",
+   "d2_rank": 170,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "R350-0243",
+   "d2_rank": 170,
+   "said": "đúng, 2 cặp đổi tên ok, Nosal với Nosai là 1, Legion thì cấp ID mới đi, 51 ca rời ok hết , xuất riêng cho tôi 1 file của ngày hôm nay rồi sau đó cập nhật DB",
+   "date": "2026-12-17"
+  }
+ ],
+ "exclude_d2": [
+  {
+   "d2_rank": 140,
+   "reason": "T1 350 excluded per standing rule (README open item)"
+  },
+  {
+   "d2_rank": 146,
+   "reason": "SEXY COOKIE 2 excluded per Chow verdict 06/12/2026, kept excluded 17/12"
+  },
+  {
+   "d2_rank": 153,
+   "reason": "Legion XI excluded per Chow verdict 06/12/2026, kept excluded 17/12"
+  },
+  {
+   "d2_rank": 158,
+   "reason": "SEXY COOKIE excluded per Chow verdict 06/12/2026, kept excluded 17/12"
+  },
+  {
+   "d2_rank": 166,
+   "reason": "легион4 excluded per Chow verdict 06/12/2026, kept excluded 17/12"
+  }
+ ],
+ "departures_confirmed": true,
+ "canonical_renames": []
+}
