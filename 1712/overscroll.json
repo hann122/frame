@@ -1,0 +1,10 @@
+{
+ "peak_scroll": 14266.0,
+ "peak_frame": "frames/f_0278.jpg",
+ "settled_scroll": 14218.0,
+ "settled_from_frame": "frames/f_0280.jpg",
+ "overscroll_frames": [
+  "frames/f_0278.jpg",
+  "frames/f_0279.jpg"
+ ]
+}
